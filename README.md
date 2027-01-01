@@ -1,41 +1,43 @@
 # See My University
 
-[Explore the directory](https://seemyuniversity.space/) or open [Denison University](https://seemyuniversity.space/denison) in Granville, Ohio. Search the map, walk the campus, take the cart tour or visit [Swasey Chapel](https://seemyuniversity.space/denison/Swasey-Chapel.html).
+Explore campuses in 3D. Walk through [Denison University](https://seemyuniversity.space/denison) in Granville, Ohio, take a guided cart tour or visit [Swasey Chapel](https://seemyuniversity.space/denison/Swasey-Chapel.html).
+
+[Browse the campus directory →](https://seemyuniversity.space/)
 
 ## Run locally
 
-Use Bun 1.3.12 and Python 3.12. The campus and chapel exports are included. From this directory run
+You’ll need **Bun 1.3.12** and **Python 3.12**. Both 3D models are included.
 
 ```sh
+# From the repository root
 bun install --frozen-lockfile
 bun run dev
 ```
 
-Open [localhost](http://127.0.0.1:14292/). For homepage-only edits after the first build, use `bun run dev:site`. Rebuild the stage and restart the server after editing a school.
+Open [http://127.0.0.1:14292](http://127.0.0.1:14292/). Restart `bun run dev` after editing a school. For homepage changes, `bun run dev:site` reuses the last campus build.
 
-The map and chapel show the See My University logo beside the school name. To include the local Denison wordmark, supply `schools/denison/map/denison-wordmark.png` and use `bun run dev:branded` or `bun run build:branded`. Both commands set `DENISON_WORDMARK=1` for that run. Without this flag, the build uses text even if the PNG is present.
-
-| Directory | Contents |
-| --- | --- |
-| [website](website/README.md) | Directory, search, preview loading, shared routing and Cloudflare Worker |
-| [schools/denison](schools/denison/README.md) | Standalone Bun project with its own MIT license |
-| [schools/denison/map](schools/denison/map/index.html) | Campus map, geometry, navigation and cart tour |
-| [schools/denison/blender](schools/denison/blender/README.md) | Editable scenes, libraries and ground masks in metres |
-| [schools/denison/landmark](schools/denison/landmark/index.html) | Chapel page, miniature, materials and export tools |
+To replace the default “Denison” text with a [local wordmark](schools/denison/README.md#run-the-viewers), use `bun run dev:branded` or `bun run build:branded`.
 
 ## Test and deploy
 
-```sh
-bun run check
-bun run preview
-```
+| Command | What it does |
+| --- | --- |
+| `bun run test` | Tests the website and campus viewers. |
+| `bun run check` | Runs tests, builds the site and performs a Wrangler dry run. |
+| `bun run preview` | Serves the build at [127.0.0.1:14296](http://127.0.0.1:14296/). |
 
-Both `bun run check` and `bun run deploy` run the tests, rebuild the site and perform a Wrangler dry run. Use `bun run test` for the tests alone.
+Run `bun run check` before starting the preview. In a second terminal, run `bun tests/smoke.js`. See [browser review](website/README.md#browser-review) for WebGL and mobile checks.
 
-In another terminal run `bun tests/smoke.js`. The [browser review](website/README.md#browser-review) also exercises WebGL and mobile layouts. Only the generated root `dist/` directory is served. Keep research, footage, local credentials and working files outside it. Set `DENISON_WORDMARK=1` for the deployment command only when you intend to publish the supplied mark.
+**Deploying a fork?** Change the Worker name and domain in [wrangler.jsonc](wrangler.jsonc) first. The default route covers all of `seemyuniversity.space`.
 
-[wrangler.jsonc](wrangler.jsonc) targets the **seemyuniversity** Worker and the entire **seemyuniversity.space** hostname. Forks should change both before deploying. With the intended Cloudflare account authenticated, run `bun run deploy` and then `bun tests/smoke.js https://seemyuniversity.space/`. Each deployment builds both viewers and checks the Worker bundle before uploading.
+Sign in to Cloudflare and run `bun run deploy` to repeat the checks and publish `dist/`. Keep private files out of this directory. Set `DENISON_WORDMARK=1` only to publish the wordmark.
+
+Verify the live site with `bun tests/smoke.js https://seemyuniversity.space/` or substitute your own URL.
+
+## Guides
+
+[Add a school](website/README.md#add-a-school) · [Run the Denison viewers](schools/denison/README.md) · [Edit the Blender models](schools/denison/blender/README.md)
 
 ## License
 
-[MIT](LICENSE) for original project work. Denison retains its [original MIT notice](schools/denison/LICENSE). Third-party materials and marks retain their own terms. See [school credits](schools/denison/README.md#credits). This independent project makes no claim of university endorsement.
+[MIT](LICENSE) for original work, with a [separate MIT notice for Denison](schools/denison/LICENSE). [Third-party assets and marks](schools/denison/README.md#credits) retain their own terms. This independent project claims no university endorsement.
