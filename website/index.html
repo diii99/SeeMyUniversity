@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#faf9f7" />
+    <title>See My University · Explore campuses in 3D</title>
+    <meta
+      name="description"
+      content="Find a university by name or location and explore its campus on an interactive 3D map."
+    />
+    <link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico" />
+    <link rel="icon" type="image/svg+xml" sizes="any" href="/SeeMyUniversity-Charcoal-Stone.svg" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./"
+        ><img src="/SeeMyUniversity-Charcoal-Stone.svg" alt="" width="36" height="34" />See My
+        University</a
+      >
+      <nav aria-label="Main">
+        <button id="about" aria-haspopup="dialog" aria-controls="project">About</button>
+        <details id="explore">
+          <summary>
+            <span>Explore</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path class="chevron" d="m6 9 6 6 6-6" />
+              <path class="menu-lines" d="M4 8h16M4 16h16" />
+              <path class="menu-close" d="M5 5l14 14M19 5 5 19" />
+            </svg>
+          </summary>
+          <div id="destinations"></div>
+        </details>
+      </nav>
+    </header>
+    <template id="destination">
+      <a>
+        <img alt="" loading="lazy" />
+        <span><small></small><strong></strong></span>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></svg>
+      </a>
+    </template>
+    <main>
+      <section class="hero" aria-labelledby="heading">
+        <h1 id="heading">Explore campuses <em>in 3D</em></h1>
+        <label class="search" data-icon="search">
+          <input
+            placeholder="Search by university or location"
+            aria-label="Search by university or location"
+            type="search"
+            autocomplete="off"
+          />
+          <kbd>/</kbd>
+        </label>
+      </section>
+      <section aria-labelledby="section">
+        <div class="toolbar">
+          <h2 id="section">All universities</h2>
+          <span id="count" aria-live="polite"></span>
+          <div class="toggle" role="group" aria-label="Display">
+            <button
+              id="list"
+              aria-label="List view"
+              title="List view"
+              aria-pressed="true"
+              data-icon="list"
+            ></button>
+            <button
+              id="grid"
+              aria-label="Grid view"
+              title="Grid view"
+              aria-pressed="false"
+              data-icon="grid"
+            ></button>
+          </div>
+        </div>
+        <ul id="results"></ul>
+        <div id="empty" hidden>
+          <p role="status">No universities match your search.</p>
+          <button>Show all universities</button>
+        </div>
+      </section>
+    </main>
+    <template id="listing">
+      <li>
+        <div class="art"><img loading="lazy" alt="" /></div>
+        <div class="info">
+          <h3><a class="name"></a></h3>
+          <p class="place" data-icon="pin"><span></span></p>
+        </div>
+        <div class="actions">
+          <button class="preview" data-icon="cube">3D preview</button>
+          <a class="open">Open map<span data-icon="arrow"></span></a>
+        </div>
+      </li>
+    </template>
+    <dialog id="project" aria-labelledby="title" aria-describedby="description">
+      <button class="close" aria-label="Close" data-icon="close"></button>
+      <h2 id="title">
+        <img src="/SeeMyUniversity-Charcoal-Stone.svg" alt="" width="28" height="27" />
+        See My University
+      </h2>
+      <p id="description">
+        An independent collection of 3D campus maps. Some buildings and paths are approximate.
+      </p>
+      <small>
+        <a href="/licenses.txt">Site licenses</a>
+        <span aria-hidden="true">·</span>
+        <span id="map-licenses"></span>
+        <span aria-hidden="true">·</span>
+        <a href="https://polyhaven.com/license">Texture credits</a>
+      </small>
+    </dialog>
+    <dialog id="viewer" aria-labelledby="landmark">
+      <button class="close" aria-label="Close preview" data-icon="close"></button>
+      <h2><a id="landmark"></a></h2>
+      <div class="preview-meta">
+        <p id="campus"></p>
+        <span>Drag to rotate</span>
+      </div>
+      <div id="stage"></div>
+      <div class="preview-actions">
+        <a id="detail" data-icon="arrow">Visit landmark</a>
+        <div id="controls" hidden>
+          <fieldset id="lighting" aria-label="Time of day">
+            <div class="toggle">
+              <label data-icon="sun">
+                <input type="radio" name="light" value="0" checked />Daylight
+              </label>
+              <label data-icon="sunset">
+                <input type="radio" name="light" value="1" />Golden hour
+              </label>
+              <label data-icon="moon">
+                <input type="radio" name="light" value="2" />Blue hour
+              </label>
+            </div>
+          </fieldset>
+          <button id="reset" data-icon="reset" title="Reset view" aria-label="Reset view"></button>
+        </div>
+      </div>
+    </dialog>
+    <noscript>Enable JavaScript to browse universities.</noscript>
+    <script type="module" src="./home.js"></script>
+  </body>
+</html>

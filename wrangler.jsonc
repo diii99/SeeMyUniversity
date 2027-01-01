@@ -1,0 +1,17 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "seemyuniversity",
+  "compatibility_date": "2026-07-28",
+  "main": "./website/worker.js",
+  "workers_dev": true,
+  "dev": { "host": "127.0.0.1" },
+  "routes": [
+    { "pattern": "seemyuniversity.space/*", "zone_name": "seemyuniversity.space" }
+  ],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "run_worker_first": ["/index.html", "/*/index.html"]
+  }
+}

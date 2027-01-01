@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#17222a" />
+    <title>Swasey Chapel · Denison University</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <canvas
+        aria-label="Swasey Chapel in 3D. Drag to orbit, scroll or pinch to zoom. Use arrow keys to switch views."
+        tabindex="0"
+      ></canvas>
+      <div class="shade"></div>
+      <header>
+        <div class="identity"><!-- viewer-brand --></div>
+        <nav aria-label="Scene options">
+          <button class="glass" id="time" aria-expanded="false" aria-controls="choices"></button>
+          <div id="choices" hidden></div>
+          <button
+            class="glass circle"
+            id="about"
+            title="About the chapel"
+            aria-label="About the chapel"
+          ></button>
+          <button
+            class="glass circle"
+            id="full"
+            title="Enter fullscreen"
+            aria-label="Enter fullscreen"
+          ></button>
+        </nav>
+      </header>
+      <div id="tools" class="glass">
+        <button id="plus" title="Zoom in" aria-label="Zoom in"></button>
+        <button id="minus" title="Zoom out" aria-label="Zoom out"></button>
+        <button id="reset" title="Reset view" aria-label="Reset view"></button>
+      </div>
+      <footer>
+        <section>
+          <div class="place">
+            <svg viewBox="0 0 24 24">
+              <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z" />
+              <circle cx="12" cy="10" r="2.8" /></svg
+            >Granville, Ohio
+          </div>
+          <h1>Swasey Chapel</h1>
+          <div class="stepper">
+            <button class="circle glass" id="prev" aria-label="Previous view"></button>
+            <button class="circle glass" id="next" aria-label="Next view"></button>
+            <div id="counter" aria-live="polite"></div>
+          </div>
+        </section>
+        <div id="hint">
+          <svg viewBox="0 0 24 24">
+            <rect x="5" y="2" width="14" height="20" rx="7" />
+            <path d="M12 6v4" /></svg
+          >Drag to orbit
+        </div>
+        <div id="strip" role="group" aria-label="Camera views"></div>
+      </footer>
+      <div id="status" role="status">Loading chapel…</div>
+    </main>
+    <dialog aria-labelledby="title">
+      <button class="circle" id="close" aria-label="Close"></button>
+      <div class="place">Denison University · 1924</div>
+      <h2 id="title">Swasey Chapel</h2>
+      <p>
+        Architect Arnold Brunner paired Harvard brick with pale Bedford limestone. From the lawn, look up
+        past the six Ionic columns to the open arches beneath the copper dome.
+      </p>
+      <p>
+        This interactive exterior study uses the Denison project’s Blender model. The planting, paths,
+        reflections and time of day are illustrative. Some dimensions and details remain estimates.
+      </p>
+      <p>
+        Drag to orbit, pinch or scroll to zoom, and use the left and right arrow keys to switch views.
+      </p>
+      <a href="https://denison.edu/map/places/swasey-chapel" target="_blank" rel="noopener"
+        >Denison’s chapel history ↗</a
+      >
+      <small
+        >3D model from the Denison reconstruction · Three.js<br />Sky and surface textures from
+        <a href="https://polyhaven.com/license" target="_blank" rel="noopener"
+          >Poly Haven (CC0)</a
+        ></small
+      >
+    </dialog>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

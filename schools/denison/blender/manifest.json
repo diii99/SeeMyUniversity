@@ -1,0 +1,2200 @@
+{
+  "units": "metres",
+  "blender": "5.3",
+  "files": [
+    {
+      "file": "Campus.blend",
+      "sha256": "bbd931332a44b238c804f1eb4946b37244712bb6dc8adba4e46207a9b4e84a33",
+      "source": "outputs/parcel8-campus/eb3408ab1d1081c0/scene.blend",
+      "source_sha256": "b39a577ab07d1de0b407fe1b6c5d81b9a2cd710ebb0d661ea1953a14139ec57d",
+      "dependencies": [
+        "libraries/arrival.blend",
+        "libraries/arrival_plants.blend",
+        "libraries/arrival_plaza.blend",
+        "libraries/artshill2_burton.blend",
+        "libraries/artshill2_doane.blend",
+        "libraries/artshill2_king.blend",
+        "libraries/artshill2_stone.blend",
+        "libraries/artshill_chair.blend",
+        "libraries/barney-library.blend",
+        "libraries/beaver-hall.blend",
+        "libraries/betadistrict_house.blend",
+        "libraries/brownstone_court.blend",
+        "libraries/brownstones.blend",
+        "libraries/bryant-library.blend",
+        "libraries/bryant_atrium-library.blend",
+        "libraries/bryant_light-library.blend",
+        "libraries/chapel-garden.blend",
+        "libraries/chapel-lane.blend",
+        "libraries/chapel.blend",
+        "libraries/crawford-hall.blend",
+        "libraries/crossing-library.blend",
+        "libraries/curtis_court-library.blend",
+        "libraries/curtis_dining-library.blend",
+        "libraries/curtis_east-library.blend",
+        "libraries/curtis_west-library.blend",
+        "libraries/doane-library.blend",
+        "libraries/east-hall.blend",
+        "libraries/eastfields2_district_bancroft.blend",
+        "libraries/eastfields2_district_lamson.blend",
+        "libraries/eastfields3_kienzle.blend",
+        "libraries/eastfields_pilot.blend",
+        "libraries/eastplant7_service.blend",
+        "libraries/ebaugh-library.blend",
+        "libraries/eisner-library.blend",
+        "libraries/entrance_cap.blend",
+        "libraries/extension7-land--1_1.blend",
+        "libraries/extension7-land--1_2.blend",
+        "libraries/extension7-land-0_0.blend",
+        "libraries/extension7-land-0_1.blend",
+        "libraries/extension7-land-0_2.blend",
+        "libraries/extension7-land-1_0.blend",
+        "libraries/fellows-library.blend",
+        "libraries/fieldhouse_light.blend",
+        "libraries/fieldhouse_roof.blend",
+        "libraries/fieldhouse_sport.blend",
+        "libraries/forecourt-library.blend",
+        "libraries/gamma7_house.blend",
+        "libraries/garage.blend",
+        "libraries/gilpatrick-library.blend",
+        "libraries/herrick-library.blend",
+        "libraries/herrick_lights-library.blend",
+        "libraries/herrick_room-library.blend",
+        "libraries/higley-garden.blend",
+        "libraries/higley-library.blend",
+        "libraries/hilltown-land--1_-1.blend",
+        "libraries/hilltown-land--1_0.blend",
+        "libraries/hilltown-land-1_-1.blend",
+        "libraries/hilltown-land-1_1.blend",
+        "libraries/hoaglin-library.blend",
+        "libraries/hub_steps.blend",
+        "libraries/hub_track.blend",
+        "libraries/hub_west.blend",
+        "libraries/huffman-hall.blend",
+        "libraries/king_center-library.blend",
+        "libraries/king_commons-library.blend",
+        "libraries/king_light-library.blend",
+        "libraries/knapp-library.blend",
+        "libraries/knobel-library.blend",
+        "libraries/library-garden.blend",
+        "libraries/library-lights.blend",
+        "libraries/livingston_court.blend",
+        "libraries/livingston_light.blend",
+        "libraries/livingston_roof.blend",
+        "libraries/lodge_house.blend",
+        "libraries/lodge_south.blend",
+        "libraries/lodge_walk.blend",
+        "libraries/martin_hall-library.blend",
+        "libraries/martin_light-library.blend",
+        "libraries/mitchell_court.blend",
+        "libraries/mitchell_desk.blend",
+        "libraries/mitchell_finish.blend",
+        "libraries/mitchell_lantern.blend",
+        "libraries/mitchell_portal.blend",
+        "libraries/mitchell_wash.blend",
+        "libraries/moon_light.blend",
+        "libraries/moon_patios.blend",
+        "libraries/moon_rooms.blend",
+        "libraries/moon_shell.blend",
+        "libraries/morgan-library.blend",
+        "libraries/mudd-library.blend",
+        "libraries/mulberryrow2_annex.blend",
+        "libraries/mulberryrow2_monomoy.blend",
+        "libraries/mulberryrow3_arts.blend",
+        "libraries/mulberryrow4_theta.blend",
+        "libraries/mulberryrow5_cinema.blend",
+        "libraries/mulberryrow5_mix.blend",
+        "libraries/northloop2_preston.blend",
+        "libraries/northloop4_grade_morrow.blend",
+        "libraries/northloop4_grade_schaff.blend",
+        "libraries/northloop4_kappa.blend",
+        "libraries/northloop4_moshier.blend",
+        "libraries/northloop4_sigma.blend",
+        "libraries/observatory.blend",
+        "libraries/olinwest2_olin.blend",
+        "libraries/olinwest2_talbot.blend",
+        "libraries/parcel8-land.blend",
+        "libraries/preston_walk.blend",
+        "libraries/reese-library.blend",
+        "libraries/refractor.blend",
+        "libraries/rose_canopy.blend",
+        "libraries/rose_garden.blend",
+        "libraries/rose_porch.blend",
+        "libraries/rose_roof.blend",
+        "libraries/rose_shell.blend",
+        "libraries/sawyer-hall.blend",
+        "libraries/shaw-hall.blend",
+        "libraries/shepardson-hall.blend",
+        "libraries/shorney-library.blend",
+        "libraries/shorney_lamps-library.blend",
+        "libraries/silverstein_court.blend",
+        "libraries/silverstein_garden.blend",
+        "libraries/silverstein_light.blend",
+        "libraries/silverstein_room.blend",
+        "libraries/silverstein_shell.blend",
+        "libraries/slayter-library.blend",
+        "libraries/smith-library.blend",
+        "libraries/south8_house.blend",
+        "libraries/standfit.blend",
+        "libraries/sunset_block.blend",
+        "libraries/sunset_brown.blend",
+        "libraries/sunset_good.blend",
+        "libraries/sunset_myers.blend",
+        "libraries/sunset_pratt.blend",
+        "libraries/sunset_roof.blend",
+        "libraries/sunset_stack.blend",
+        "libraries/sunset_sunset.blend",
+        "libraries/swasey-hall.blend",
+        "libraries/swasey-lights.blend",
+        "libraries/tank_e-library.blend",
+        "libraries/tank_w-library.blend",
+        "libraries/taylor_house.blend",
+        "libraries/taylor_road.blend",
+        "libraries/terrace.blend",
+        "libraries/tile-2_0.blend",
+        "libraries/tile-2_1.blend",
+        "libraries/tile-2_2.blend",
+        "libraries/transit-garden.blend",
+        "libraries/tri8_house.blend",
+        "libraries/trumbull_light.blend",
+        "libraries/trumbull_pool.blend",
+        "libraries/trumbull_shell.blend",
+        "libraries/trumbull_structure.blend",
+        "libraries/wellness_court-library.blend",
+        "libraries/wellness_lights-library.blend",
+        "libraries/west_court-library.blend",
+        "libraries/whisler_road.blend"
+      ]
+    },
+    {
+      "file": "Chapel Walk.blend",
+      "sha256": "8e892b68d60faf4954ec523a9b565541816156afdad31703e133ba36b587a941",
+      "source": "outputs/extension7-walk/1f37975082159889/scene.blend",
+      "source_sha256": "7addfd7cf258e899fe2b2df8a6145aaeece6aaae2392f3a9785507bc294163b5",
+      "dependencies": [
+        "libraries/arrival.blend",
+        "libraries/arrival_plants.blend",
+        "libraries/arrival_plaza.blend",
+        "libraries/artshill2_burton.blend",
+        "libraries/artshill2_doane.blend",
+        "libraries/artshill2_king.blend",
+        "libraries/artshill2_stone.blend",
+        "libraries/artshill_chair.blend",
+        "libraries/barney-library.blend",
+        "libraries/beaver-hall.blend",
+        "libraries/betadistrict_house.blend",
+        "libraries/brownstone_court.blend",
+        "libraries/brownstones.blend",
+        "libraries/bryant-library.blend",
+        "libraries/bryant_atrium-library.blend",
+        "libraries/bryant_light-library.blend",
+        "libraries/chapel-garden.blend",
+        "libraries/chapel-lane.blend",
+        "libraries/chapel.blend",
+        "libraries/crawford-hall.blend",
+        "libraries/crossing-library.blend",
+        "libraries/curtis_court-library.blend",
+        "libraries/curtis_dining-library.blend",
+        "libraries/curtis_east-library.blend",
+        "libraries/curtis_west-library.blend",
+        "libraries/doane-library.blend",
+        "libraries/east-hall.blend",
+        "libraries/eastfields2_district_bancroft.blend",
+        "libraries/eastfields2_district_lamson.blend",
+        "libraries/eastfields3_kienzle.blend",
+        "libraries/eastfields_pilot.blend",
+        "libraries/eastplant7_service.blend",
+        "libraries/ebaugh-library.blend",
+        "libraries/eisner-library.blend",
+        "libraries/entrance_cap.blend",
+        "libraries/extension7-land--1_1.blend",
+        "libraries/extension7-land--1_2.blend",
+        "libraries/extension7-land-0_-1.blend",
+        "libraries/extension7-land-0_0.blend",
+        "libraries/extension7-land-0_1.blend",
+        "libraries/extension7-land-0_2.blend",
+        "libraries/extension7-land-1_0.blend",
+        "libraries/fellows-library.blend",
+        "libraries/fieldhouse_light.blend",
+        "libraries/fieldhouse_roof.blend",
+        "libraries/fieldhouse_sport.blend",
+        "libraries/forecourt-library.blend",
+        "libraries/gamma7_house.blend",
+        "libraries/garage.blend",
+        "libraries/gilpatrick-library.blend",
+        "libraries/herrick-library.blend",
+        "libraries/herrick_lights-library.blend",
+        "libraries/herrick_room-library.blend",
+        "libraries/higley-garden.blend",
+        "libraries/higley-library.blend",
+        "libraries/hilltown-land--1_-1.blend",
+        "libraries/hilltown-land--1_0.blend",
+        "libraries/hilltown-land-1_-1.blend",
+        "libraries/hilltown-land-1_1.blend",
+        "libraries/hoaglin-library.blend",
+        "libraries/hub_steps.blend",
+        "libraries/hub_track.blend",
+        "libraries/hub_west.blend",
+        "libraries/huffman-hall.blend",
+        "libraries/king_center-library.blend",
+        "libraries/king_commons-library.blend",
+        "libraries/king_light-library.blend",
+        "libraries/knapp-library.blend",
+        "libraries/knobel-library.blend",
+        "libraries/library-garden.blend",
+        "libraries/library-lights.blend",
+        "libraries/livingston_court.blend",
+        "libraries/livingston_light.blend",
+        "libraries/livingston_roof.blend",
+        "libraries/lodge_house.blend",
+        "libraries/lodge_south.blend",
+        "libraries/lodge_walk.blend",
+        "libraries/martin_hall-library.blend",
+        "libraries/martin_light-library.blend",
+        "libraries/mitchell_court.blend",
+        "libraries/mitchell_desk.blend",
+        "libraries/mitchell_finish.blend",
+        "libraries/mitchell_lantern.blend",
+        "libraries/mitchell_portal.blend",
+        "libraries/mitchell_wash.blend",
+        "libraries/moon_light.blend",
+        "libraries/moon_patios.blend",
+        "libraries/moon_rooms.blend",
+        "libraries/moon_shell.blend",
+        "libraries/morgan-library.blend",
+        "libraries/mudd-library.blend",
+        "libraries/mulberryrow2_annex.blend",
+        "libraries/mulberryrow2_monomoy.blend",
+        "libraries/mulberryrow3_arts.blend",
+        "libraries/mulberryrow4_theta.blend",
+        "libraries/mulberryrow5_cinema.blend",
+        "libraries/mulberryrow5_mix.blend",
+        "libraries/northloop2_preston.blend",
+        "libraries/northloop4_grade_morrow.blend",
+        "libraries/northloop4_grade_schaff.blend",
+        "libraries/northloop4_kappa.blend",
+        "libraries/northloop4_moshier.blend",
+        "libraries/northloop4_sigma.blend",
+        "libraries/observatory.blend",
+        "libraries/olinwest2_olin.blend",
+        "libraries/olinwest2_talbot.blend",
+        "libraries/preston_walk.blend",
+        "libraries/reese-library.blend",
+        "libraries/refractor.blend",
+        "libraries/rose_canopy.blend",
+        "libraries/rose_garden.blend",
+        "libraries/rose_porch.blend",
+        "libraries/rose_roof.blend",
+        "libraries/rose_shell.blend",
+        "libraries/sawyer-hall.blend",
+        "libraries/shaw-hall.blend",
+        "libraries/shepardson-hall.blend",
+        "libraries/shorney-library.blend",
+        "libraries/shorney_lamps-library.blend",
+        "libraries/silverstein_court.blend",
+        "libraries/silverstein_garden.blend",
+        "libraries/silverstein_light.blend",
+        "libraries/silverstein_room.blend",
+        "libraries/silverstein_shell.blend",
+        "libraries/slayter-library.blend",
+        "libraries/smith-library.blend",
+        "libraries/standfit.blend",
+        "libraries/sunset_block.blend",
+        "libraries/sunset_brown.blend",
+        "libraries/sunset_good.blend",
+        "libraries/sunset_myers.blend",
+        "libraries/sunset_pratt.blend",
+        "libraries/sunset_roof.blend",
+        "libraries/sunset_stack.blend",
+        "libraries/sunset_sunset.blend",
+        "libraries/swasey-hall.blend",
+        "libraries/swasey-lights.blend",
+        "libraries/tank_e-library.blend",
+        "libraries/tank_w-library.blend",
+        "libraries/taylor_house.blend",
+        "libraries/taylor_road.blend",
+        "libraries/terrace.blend",
+        "libraries/tile-2_0.blend",
+        "libraries/tile-2_1.blend",
+        "libraries/tile-2_2.blend",
+        "libraries/transit-garden.blend",
+        "libraries/trumbull_light.blend",
+        "libraries/trumbull_pool.blend",
+        "libraries/trumbull_shell.blend",
+        "libraries/trumbull_structure.blend",
+        "libraries/wellness_court-library.blend",
+        "libraries/wellness_lights-library.blend",
+        "libraries/west_court-library.blend",
+        "libraries/whisler_road.blend"
+      ]
+    },
+    {
+      "file": "Stadium.blend",
+      "sha256": "2f6aa4eb09d04141227fa18e041b35769e06751d829c75bf497e9da802aa3afb",
+      "source": "outputs/stadium-aerial/eb9aae81736d07f8/scene.blend",
+      "source_sha256": "63b73f044ca616fef92727c884f9d035f7e3f06b13c0662dd0c5c0b1c759fb30",
+      "dependencies": [
+        "libraries/arrival.blend",
+        "libraries/arrival_plants.blend",
+        "libraries/arrival_plaza.blend",
+        "libraries/betadistrict_house.blend",
+        "libraries/brownstone_court.blend",
+        "libraries/brownstones.blend",
+        "libraries/eastfields2_district_lamson.blend",
+        "libraries/eastfields3_kienzle.blend",
+        "libraries/entrance_cap.blend",
+        "libraries/extension7-land--1_1.blend",
+        "libraries/fieldhouse_light.blend",
+        "libraries/fieldhouse_roof.blend",
+        "libraries/fieldhouse_sport.blend",
+        "libraries/garage.blend",
+        "libraries/hub_steps.blend",
+        "libraries/hub_track.blend",
+        "libraries/hub_west.blend",
+        "libraries/livingston_court.blend",
+        "libraries/livingston_light.blend",
+        "libraries/livingston_roof.blend",
+        "libraries/lodge_house.blend",
+        "libraries/lodge_south.blend",
+        "libraries/lodge_walk.blend",
+        "libraries/mitchell_court.blend",
+        "libraries/mitchell_desk.blend",
+        "libraries/mitchell_finish.blend",
+        "libraries/mitchell_lantern.blend",
+        "libraries/mitchell_portal.blend",
+        "libraries/mitchell_wash.blend",
+        "libraries/moon_light.blend",
+        "libraries/moon_patios.blend",
+        "libraries/moon_rooms.blend",
+        "libraries/moon_shell.blend",
+        "libraries/northloop2_preston.blend",
+        "libraries/northloop4_grade_morrow.blend",
+        "libraries/northloop4_grade_schaff.blend",
+        "libraries/northloop4_kappa.blend",
+        "libraries/northloop4_moshier.blend",
+        "libraries/northloop4_sigma.blend",
+        "libraries/preston_walk.blend",
+        "libraries/rose_canopy.blend",
+        "libraries/rose_garden.blend",
+        "libraries/rose_porch.blend",
+        "libraries/rose_roof.blend",
+        "libraries/rose_shell.blend",
+        "libraries/stadium-land--1_2.blend",
+        "libraries/stadium-land-0_1.blend",
+        "libraries/stadium-land-0_2.blend",
+        "libraries/stadium_equip.blend",
+        "libraries/stadium_turf.blend",
+        "libraries/standfit.blend",
+        "libraries/sunset_block.blend",
+        "libraries/sunset_myers.blend",
+        "libraries/sunset_roof.blend",
+        "libraries/sunset_stack.blend",
+        "libraries/sunset_sunset.blend",
+        "libraries/taylor_house.blend",
+        "libraries/taylor_road.blend"
+      ]
+    },
+    {
+      "file": "cart/VisitorCart.blend",
+      "sha256": "df1afcf3ea9f2a4dbe97204603dfc5a6b3b473a74b6af9857836737ce34f03d9",
+      "source": "web/cart/VisitorCart.blend",
+      "source_sha256": "cb1dd0aa2062e433b23793416c3e62885a5d16ce0e4e3006c9e81c791c572baf",
+      "dependencies": []
+    },
+    {
+      "file": "libraries/arrival.blend",
+      "sha256": "7a31277632c6520cb7089b7a4a49f7a10f7b1c8f4da6a3e16e99d08c2b0db418",
+      "source": "outputs/arrival/1462b78c6ec8b56e/scene.blend",
+      "source_sha256": "ebf0dd95ce616e8d1d90567003e76d49bc2c83f70eaac60546fadc5ff55615f1",
+      "dependencies": [],
+      "collections": [
+        "Mitchell arrival"
+      ]
+    },
+    {
+      "file": "libraries/arrival_plants.blend",
+      "sha256": "aeac2980177413ed7364c3bf02fdc4eaab9842011dec799945f982044e31922c",
+      "source": "outputs/arrival_plants/a9af306d42e2f9ae/scene.blend",
+      "source_sha256": "7312d60d2325045dfbb96f346e0aa0f95940e57504bcbef503bfb0ed501469c2",
+      "dependencies": [],
+      "collections": [
+        "Mitchell planting"
+      ]
+    },
+    {
+      "file": "libraries/arrival_plaza.blend",
+      "sha256": "11ec40b2e02db273a5f453924a3b4c5d9bf08e50afca645b8e00a5cefcd41b91",
+      "source": "outputs/arrival_plaza/4296d3782cb3412e/scene.blend",
+      "source_sha256": "9104b5d18c21813c54210c5ef351944dd307acff48751a4b76046f303bd3b240",
+      "dependencies": [],
+      "collections": [
+        "Mitchell plaza"
+      ]
+    },
+    {
+      "file": "libraries/artshill2_burton.blend",
+      "sha256": "aefde835757f02ffd871f7c2a7611d859d71f512651fbdfb4143d3923b02bd0e",
+      "source": "outputs/artshill2_burton/8d1597b35ac398c0/scene.blend",
+      "source_sha256": "f58b05f8cfc84267b3c4d8eb505b7e1c86b35b00b4a8030c4a4ee3fc4ec2d527",
+      "dependencies": [],
+      "collections": [
+        "Burton campus"
+      ]
+    },
+    {
+      "file": "libraries/artshill2_doane.blend",
+      "sha256": "2d1973e9e942ee8339b77eb37fe6ddbbb08558f4f8318009c55fea884f2f31d1",
+      "source": "outputs/artshill2_doane/8cbe021330bf2962/scene.blend",
+      "source_sha256": "63e00d20d51a736bc52d466492cfa89d179e9e7080b6e2afbcda82898297303b",
+      "dependencies": [],
+      "collections": [
+        "Doane exterior"
+      ]
+    },
+    {
+      "file": "libraries/artshill2_king.blend",
+      "sha256": "de159cbfbe409b9263a387c575e89bea5ccd9c950b94ed93b82ec963978e02b2",
+      "source": "outputs/artshill2_king/4600174aa4fd211c/scene.blend",
+      "source_sha256": "ecdeb663d15efe4b5490411e1700dfbd1f3a1cac112274e1a893a2f9f15b7c4f",
+      "dependencies": [],
+      "collections": [
+        "King exterior"
+      ]
+    },
+    {
+      "file": "libraries/artshill2_stone.blend",
+      "sha256": "1be9da778f84da2d1c88c6db5858bb4859489ae358d670a02cdb5c06bd168bac",
+      "source": "outputs/artshill2_stone/a2f485055efddbf5/scene.blend",
+      "source_sha256": "f2be21776e1d0dc7b05cea099c3f9340b82bd094f5b5f7963e2372e2ef588f20",
+      "dependencies": [],
+      "collections": [
+        "Stone exterior"
+      ]
+    },
+    {
+      "file": "libraries/artshill_chair.blend",
+      "sha256": "1337108023662ff349ba238457f858e90ff92a9fe364572733633432ffb5ae24",
+      "source": "outputs/artshill_chair/d2ade616ddc9c936/scene.blend",
+      "source_sha256": "2aff84b9953aefd62d3ef298c129d72b33714d26b92730506aed329c35a9de26",
+      "dependencies": [],
+      "collections": [
+        "Burton furniture"
+      ]
+    },
+    {
+      "file": "libraries/barney-library.blend",
+      "sha256": "0ae3e0052699ce1e4f51b78d1657e745d011419b4b08d920fc69cb18013e214c",
+      "source": "outputs/barney-library/5006d18e2c437d26/scene.blend",
+      "source_sha256": "5366525dc33b5b6adb2d7d7048e37e7233cb1f2a2cb0b17c0960446df471c37b",
+      "dependencies": [],
+      "collections": [
+        "Barney-Davis"
+      ]
+    },
+    {
+      "file": "libraries/beaver-hall.blend",
+      "sha256": "dd6de0b5475059bc4f828a42cdef8ff026c78fb54a36148777f85185a8a31d1e",
+      "source": "outputs/beaver-hall/8f6803981c6d1dbf/scene.blend",
+      "source_sha256": "e07b14340eece2cc5644bb51f272e3f18167ac97e48b0e18c88b8cfdbd9751e4",
+      "dependencies": [],
+      "collections": [
+        "Beaver"
+      ]
+    },
+    {
+      "file": "libraries/betadistrict_house.blend",
+      "sha256": "43cc376b9009b9e529f71a3f2762db2161fe891400989035fd70da0412962948",
+      "source": "outputs/betadistrict_house/9c9269182197d122/scene.blend",
+      "source_sha256": "0ff82e2c21ae8f3f8004104bc025501bb7a5a68d5f4126a1045eca36cc2a1589",
+      "dependencies": [],
+      "collections": [
+        "Beta district exterior"
+      ]
+    },
+    {
+      "file": "libraries/brownstone_court.blend",
+      "sha256": "9faebe763d7c8d3ddc0b067fd2c638a39de0c9cd14c1579c40b1c760f0b67483",
+      "source": "outputs/brownstone_court/44ea41db7e2e4fbf/scene.blend",
+      "source_sha256": "b1e348b00d7e7dfa569de0feacffa981182687f5148931cf9e0297100b059a8b",
+      "dependencies": [],
+      "collections": [
+        "Brownstone court"
+      ]
+    },
+    {
+      "file": "libraries/brownstones.blend",
+      "sha256": "b6e7f7e0e2e86a06b065e2a3bbed6d0e12cc5ad03763ded1fa8aa0ba526bc7f7",
+      "source": "outputs/brownstones/5e0d0f2dd511e8b3/scene.blend",
+      "source_sha256": "e06bf7e7204761d2c31bf7df9841a13d4d3118668ced9708ac34cb17e0c75437",
+      "dependencies": [],
+      "collections": [
+        "Brownstone residences"
+      ]
+    },
+    {
+      "file": "libraries/bryant-library.blend",
+      "sha256": "f9e7f33ba3d737d0cb9921ce422a7a0de77e15697bcdd1774f261ff4ea6bddca",
+      "source": "outputs/bryant-library/1afe9bc70aa9b95a/scene.blend",
+      "source_sha256": "ba3a87ffae5a1fb1aeb61098daa23442ce4ab62a887cecb68da46cdef3ec55bd",
+      "dependencies": [],
+      "collections": [
+        "Bryant"
+      ]
+    },
+    {
+      "file": "libraries/bryant_atrium-library.blend",
+      "sha256": "d53588d592ce459fa25c0c4afe5cf4897d5a0a3599fe27b5c43cf5e886a613a8",
+      "source": "outputs/bryant_atrium-library/fed266a6b80a8e35/scene.blend",
+      "source_sha256": "66043e8ec80065e168b441a7722a15773a983f37a5e75277fda5a5584bf29923",
+      "dependencies": [],
+      "collections": [
+        "Bryant atrium"
+      ]
+    },
+    {
+      "file": "libraries/bryant_light-library.blend",
+      "sha256": "a73e5a899a224bf65d15fbefe1b3bb76f3a43328de674d2854070d44fd0bd3bb",
+      "source": "outputs/bryant_light-library/cd6f95b0aa8431c2/scene.blend",
+      "source_sha256": "ec532e874a638702099e77867fa1809c39f2ecb0adaaa82f371a6374adbcbe7e",
+      "dependencies": [],
+      "collections": [
+        "Bryant fixtures"
+      ]
+    },
+    {
+      "file": "libraries/chapel-garden.blend",
+      "sha256": "97b802a1715614a3eed507ed7c3c453ee8ab944458e5219e43aff10fdd471615",
+      "source": "outputs/chapel-garden/49642d8b6f6f4328/scene.blend",
+      "source_sha256": "e17774b377b0edc9925f580b57426281bc9e6497de26d2fdf0c7442c2d818dd5",
+      "dependencies": [],
+      "collections": [
+        "Chapel garden"
+      ]
+    },
+    {
+      "file": "libraries/chapel-lane.blend",
+      "sha256": "4fca71d9b1e374507c7a856e0b91853807894ecc44fb379951dfe9ed7c838ab4",
+      "source": "outputs/chapel-lane/c128f915a5e06f75/scene.blend",
+      "source_sha256": "c73e0c603fcead4e734d21e5c2cd09185d4b4c1f2a5f3f0b50c04a800804318c",
+      "dependencies": [],
+      "collections": [
+        "Chapel Walk terraces"
+      ]
+    },
+    {
+      "file": "libraries/chapel.blend",
+      "sha256": "3dc1da9a2b0fa0781314bb8156492a4b2c068f7d557ee597311c1dcdf9570824",
+      "source": "outputs/chapel/88f943e624b1dba8/scene.blend",
+      "source_sha256": "e588745e14028a7a31812316afb951f557dfd8c1747d0dd321e537755661d557",
+      "dependencies": [],
+      "collections": [
+        "Swasey"
+      ]
+    },
+    {
+      "file": "libraries/crawford-hall.blend",
+      "sha256": "8659e621bfd8b4c5441ebe599c420082a7f17573a3bcb0398fa98b3e7046b054",
+      "source": "outputs/crawford-hall/ab198afac3eb2d40/scene.blend",
+      "source_sha256": "34b43c73fc309bb69e2c4218ddee6c976d43745bf569e12232c299da64ab17d7",
+      "dependencies": [],
+      "collections": [
+        "Crawford"
+      ]
+    },
+    {
+      "file": "libraries/crossing-library.blend",
+      "sha256": "213e9976d52afa1b8b7184b8000c1ff76f1024404c8be3a1cbb726b4a82970d3",
+      "source": "outputs/crossing-library/93c94923663af1fd/scene.blend",
+      "source_sha256": "359ba8cd29bc800d2a5a95e02fed50c71e586ac2bc6094a0c6cc60559645b678",
+      "dependencies": [],
+      "collections": [
+        "Chapel Walk bridge"
+      ]
+    },
+    {
+      "file": "libraries/curtis_court-library.blend",
+      "sha256": "98037f016bdd1cd1b3e2ef4c3828fe674389b66d36b727da2c65bb01f15432f8",
+      "source": "outputs/curtis_court-library/8bcb2f41eaaaace1/scene.blend",
+      "source_sha256": "e13afc9f22c851821403a1a3c0d6944836432233f962810f99b6ff701e21b607",
+      "dependencies": [],
+      "collections": [
+        "Curtis terraces"
+      ]
+    },
+    {
+      "file": "libraries/curtis_dining-library.blend",
+      "sha256": "c845f7564695f6acb2496d07b4899e26550f2ef39f9b0d6d6b34249590cf2598",
+      "source": "outputs/curtis_dining-library/eef8ce6abdc28a8c/scene.blend",
+      "source_sha256": "47f99000f3e7569acfc1cf0c5afad5c5a7f768784de6375efae081af7e9522c5",
+      "dependencies": [],
+      "collections": [
+        "Curtis Dining"
+      ]
+    },
+    {
+      "file": "libraries/curtis_east-library.blend",
+      "sha256": "2361b127e0eaf32825c5c65b34b645cdb166fcd735bfefad96d6cd9e587824c9",
+      "source": "outputs/curtis_east-library/9291e9ef97617744/scene.blend",
+      "source_sha256": "d157f7b5d29704aef721fc541add59a9b23ff93b4494006d0c6c0a2436b5a592",
+      "dependencies": [],
+      "collections": [
+        "Curtis East"
+      ]
+    },
+    {
+      "file": "libraries/curtis_west-library.blend",
+      "sha256": "105b4d248e28e06eb5975c748cac599c1325b62b0977a6e1e7664b87191205d9",
+      "source": "outputs/curtis_west-library/5a3e67af857bf7eb/scene.blend",
+      "source_sha256": "4dd0c14d565b5ea8022372344c3129de7871c415ce4caa0277d2558fda4a5570",
+      "dependencies": [],
+      "collections": [
+        "Curtis West"
+      ]
+    },
+    {
+      "file": "libraries/doane-library.blend",
+      "sha256": "ba4fa78221a3142f3a998fd81befdb3a2a626a584da8c01b16b8b4a526b1753e",
+      "source": "outputs/doane-library/e72296e84acae366/scene.blend",
+      "source_sha256": "3a1cbe3d4ea828c4ef83300a4c9e0dad2a53616dd46311698a781e91e1ee891b",
+      "dependencies": [],
+      "collections": [
+        "Doane"
+      ]
+    },
+    {
+      "file": "libraries/east-hall.blend",
+      "sha256": "e47677579004ea58ea9c576562dc78f77acfa4a3992fd08e89713319b31ca0b1",
+      "source": "outputs/east-hall/757b2ee8e020a4e5/scene.blend",
+      "source_sha256": "d40310cfb333f298b111ae945d55a31d3d73b49236737af99f5ca9bdeb5d194e",
+      "dependencies": [],
+      "collections": [
+        "East"
+      ]
+    },
+    {
+      "file": "libraries/eastfields2_district_bancroft.blend",
+      "sha256": "028eaf0540890a47c9de167ef74082ba116e61eef9d4518d93b7e568fb65ef78",
+      "source": "outputs/eastfields2_district_bancroft/5e2b3caaee718862/scene.blend",
+      "source_sha256": "6c7cc42c9da69bc900b0309b1bd627f1a3eb130ebad9a462b4d2285c6be1435d",
+      "dependencies": [],
+      "collections": [
+        "Bancroft installed exterior"
+      ]
+    },
+    {
+      "file": "libraries/eastfields2_district_lamson.blend",
+      "sha256": "349b05798e50e3a0d5c2b1d1ad3cc12218e3e3942dfe4cf5247ee1f94758ba84",
+      "source": "outputs/eastfields2_district_lamson/f7205dc29c4a43f2/scene.blend",
+      "source_sha256": "093eaab7d89c2fab7b316d5f47472ac1895f328855bbcc6a6adc7736a3b7fb39",
+      "dependencies": [],
+      "collections": [
+        "Lamson installed exterior"
+      ]
+    },
+    {
+      "file": "libraries/eastfields3_kienzle.blend",
+      "sha256": "cd82dbf581c66c012d8119323a4963c0fed193d557ca2194b15387d23c87157d",
+      "source": "outputs/eastfields3_kienzle/f910aa008b74c55e/scene.blend",
+      "source_sha256": "9e5514844c0af22774451ec50719080e067728655995dae2d8373bce259b7b12",
+      "dependencies": [],
+      "collections": [
+        "Kienzle west fitted exterior"
+      ]
+    },
+    {
+      "file": "libraries/eastfields_pilot.blend",
+      "sha256": "9f60677322d74b7737af170b13103f0649b7231357172c037fcb679d2db6a151",
+      "source": "outputs/eastfields_pilot/6d6355049473fba7/scene.blend",
+      "source_sha256": "3ef3dbc867707ba54e997bf88f9508d8835b74e3a0bcb967c72ba923bcc5e58b",
+      "dependencies": [],
+      "collections": [
+        "Whisler facade study"
+      ]
+    },
+    {
+      "file": "libraries/eastplant7_service.blend",
+      "sha256": "d899b87b42fc8850b4ec8adc9d841387efed820945fa8a79eb2c4d9fdde7b7fd",
+      "source": "outputs/eastplant7_service/09459bbce33ec7a1/scene.blend",
+      "source_sha256": "f0759fac7144a9e194958150f4c26906bb6bd0dea160a1f84d2bfef803c9d555",
+      "dependencies": [],
+      "collections": [
+        "Eastern heating plant trial"
+      ]
+    },
+    {
+      "file": "libraries/ebaugh-library.blend",
+      "sha256": "5c552eff32b39552c232d667fe7b0cea84ab4387edea2f3133bc09fe7cc328d2",
+      "source": "outputs/ebaugh-library/91472eefa7eb0339/scene.blend",
+      "source_sha256": "af3dd67ed4bd5c74e0e8a2d53477b982f127da283dbe4cf4cf9a3da4898bd6f7",
+      "dependencies": [],
+      "collections": [
+        "Ebaugh"
+      ]
+    },
+    {
+      "file": "libraries/eisner-library.blend",
+      "sha256": "6348526c2ee2eb0f096cdffb93959d6b2b7ad0d47221d2942c233c942be1efdc",
+      "source": "outputs/eisner-library/e1bf2fe5dafb6959/scene.blend",
+      "source_sha256": "174ceea8e3ecbe8f19e9c4513d6713327d99c681ec36a4858519f317daa53f6e",
+      "dependencies": [],
+      "collections": [
+        "Eisner"
+      ]
+    },
+    {
+      "file": "libraries/entrance_cap.blend",
+      "sha256": "3708a7ff6047bcebe8eff9f8606c7fe4576aceeffeb85a445e702269b5faaabd",
+      "source": "outputs/entrance_cap/58ffbe0949729f91/scene.blend",
+      "source_sha256": "c77a7354bf8883119ef2a70dff81aef9a376449831d49c7542daf54e7f77a3c7",
+      "dependencies": [],
+      "collections": [
+        "Entrance canopy"
+      ]
+    },
+    {
+      "file": "libraries/extension7-land--1_1.blend",
+      "sha256": "b4f47189a3ce09143689a3316250c287b0d915eeef6c4710bfc04c0fa0adf2ef",
+      "source": "outputs/extension7-land--1_1/67493286c0ebda09/scene.blend",
+      "source_sha256": "cc09378b5eab4f62367de92dea6572466158c70508c0572ca281358324db6f10",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/coverage-1_1-a7a596e2b5e831.png"
+      ],
+      "collections": [
+        "Hill -1_1"
+      ]
+    },
+    {
+      "file": "libraries/extension7-land--1_2.blend",
+      "sha256": "068d11fb8f1c6596f0fd54643e4338521018f8f6721992cf818d7ac2517cd350",
+      "source": "outputs/extension7-land--1_2/44f966629808f46c/scene.blend",
+      "source_sha256": "7f94dc69fad16022f4d121ffc6597f665929f12b442332dde8bff7355c72a060",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/coverage-1_2-1d3d7c8e64bf04.png"
+      ],
+      "collections": [
+        "Hill -1_2"
+      ]
+    },
+    {
+      "file": "libraries/extension7-land-0_-1.blend",
+      "sha256": "91f122a11c51a35cb58f726fcafcc5fb7ce0fb304f3dfbb865b175c381d006c5",
+      "source": "outputs/extension7-land-0_-1/05b18bb90ed9b15e/scene.blend",
+      "source_sha256": "0dd1375b6d56f33a0a6691dade5087a9af1c785817d595ce1a140bd750a6b6fe",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/coverage0_-1-6b23a64e4fdd12.png"
+      ],
+      "collections": [
+        "Hill 0_-1"
+      ]
+    },
+    {
+      "file": "libraries/extension7-land-0_0.blend",
+      "sha256": "8a8a63b82e05599cdc4796075695fc5f7d3d3223d920ea01a20883f5003d33f3",
+      "source": "outputs/extension7-land-0_0/f5073e80e130c5ff/scene.blend",
+      "source_sha256": "81695b9246edac9b305fbf53ea323436c7bd187dce0360d673464ac8ef28b339",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/coverage0_0-c7fa90af64d14e.png"
+      ],
+      "collections": [
+        "Hill 0_0"
+      ]
+    },
+    {
+      "file": "libraries/extension7-land-0_1.blend",
+      "sha256": "dc8b205f8ad8c11e48f1ec0f8a04e1e262941585558294c62ae50a87dde271f2",
+      "source": "outputs/extension7-land-0_1/22f702ae6e452c5d/scene.blend",
+      "source_sha256": "07216c4835446a35821e5809d8bee47d29fe7fe38b3edff3139ddd24c94089a7",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/coverage0_1-b2f6fb10572f90.png"
+      ],
+      "collections": [
+        "Hill 0_1"
+      ]
+    },
+    {
+      "file": "libraries/extension7-land-0_2.blend",
+      "sha256": "b2ba5735a37514d74ec8ba63404164bf9cb2ec2805df523d63963e852a8839ee",
+      "source": "outputs/extension7-land-0_2/28cbcf356e07de89/scene.blend",
+      "source_sha256": "e57950d132bf5fa5937172bb0df16809e764c6f4e4dd8b1265965e2cac9b0939",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/coverage0_2-81023d04659f0d.png"
+      ],
+      "collections": [
+        "Hill 0_2"
+      ]
+    },
+    {
+      "file": "libraries/extension7-land-1_0.blend",
+      "sha256": "bce1769a15a66b781c8d690aa760111367989e06132f7e665aff6ccb81334a82",
+      "source": "outputs/extension7-land-1_0/4a23e11e978eebbd/scene.blend",
+      "source_sha256": "c22128e067c5f1e73bb20568fdd64891168e6513b45f1590e43430a5c6cd6ae3",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/plantdrive7-31f27aa1895e76db.png"
+      ],
+      "collections": [
+        "Hill 1_0"
+      ]
+    },
+    {
+      "file": "libraries/fellows-library.blend",
+      "sha256": "62bd966bc3804b6c5074b2d1c6c838cefb55715316b313837b35cd4d30a2716a",
+      "source": "outputs/fellows-library/99647b93b19342b2/scene.blend",
+      "source_sha256": "022446736712ed36e547646779b98a12e124758a0b54c42c289dcf781a7d419c",
+      "dependencies": [],
+      "collections": [
+        "Fellows"
+      ]
+    },
+    {
+      "file": "libraries/fieldhouse_light.blend",
+      "sha256": "4e800accfc248910d8b2383af333773c0e3f6c8b311ace088beca014cbb8ce7a",
+      "source": "outputs/fieldhouse_light/fc31dba1c2c48630/scene.blend",
+      "source_sha256": "ebf42799ffe5c975065678887e7180627428984213f312febe5126045ff6cd75",
+      "dependencies": [],
+      "collections": [
+        "Fieldhouse lighting"
+      ]
+    },
+    {
+      "file": "libraries/fieldhouse_roof.blend",
+      "sha256": "985dd15cf07800f6f2d080b797794707d2773f408d39ff7af8a6b78226aa96ac",
+      "source": "outputs/fieldhouse_roof/6d1a9d4d4b678a3d/scene.blend",
+      "source_sha256": "993f13f6a369b235f8db996dc98b252356aaba8aeff00b9e60e709ce38070c72",
+      "dependencies": [],
+      "collections": [
+        "Mitchell vault"
+      ]
+    },
+    {
+      "file": "libraries/fieldhouse_sport.blend",
+      "sha256": "31bb07bb32c82c4c3afd95466eb262c2b3391f64b547e8b4ba5fc97367f87ff9",
+      "source": "outputs/fieldhouse_sport/46150bcb6426451f/scene.blend",
+      "source_sha256": "9f47fe1bc0976e29d518b2bc01b341c17d9e42b2bdc22b2c42704028dbf53be2",
+      "dependencies": [],
+      "collections": [
+        "Fieldhouse track"
+      ]
+    },
+    {
+      "file": "libraries/forecourt-library.blend",
+      "sha256": "90df0c157f76da762978ab306c50a0d20873bc15bfec00b0cd8c5ca1b2ee78ca",
+      "source": "outputs/forecourt-library/03e16bb3864be317/scene.blend",
+      "source_sha256": "0b4702041b082a746e930de2aebbb6277deaac9070a8a0f298fa2fa7fcff4b28",
+      "dependencies": [],
+      "collections": [
+        "Forecourt"
+      ]
+    },
+    {
+      "file": "libraries/gamma7_house.blend",
+      "sha256": "538030fab52651950a4e4cba9823f06ea25303a61799286305c75b2c9b0dd913",
+      "source": "outputs/gamma7_house/41c41a26161e6980/scene.blend",
+      "source_sha256": "85b864784ac09851e23c7f653291bcd989a81bd3769f524aac2b33828f71ee0a",
+      "dependencies": [],
+      "collections": [
+        "203 North Mulberry exterior trial"
+      ]
+    },
+    {
+      "file": "libraries/garage.blend",
+      "sha256": "4bafafc9f611dcb2ae64465e3e283ef7a9ded59fae5aa75bff513eb11256e456",
+      "source": "outputs/garage/b7fb8feea9d33758/scene.blend",
+      "source_sha256": "20f825a4552412e5d0a29fd9401ea39fcebd07b63882e29c2f779f1479ad7ab0",
+      "dependencies": [],
+      "collections": [
+        "Rose House Garage"
+      ]
+    },
+    {
+      "file": "libraries/gilpatrick-library.blend",
+      "sha256": "1330053a2be2a6ebfdda0afc1dab4f1f28bdc47ce1c8e786ef8fe4420c227b6a",
+      "source": "outputs/gilpatrick-library/90fc490a0ab8b652/scene.blend",
+      "source_sha256": "0ffc47696e559c7bd398b503fc3f1ecc888d5c1d33e33c80bdcd2732936461ab",
+      "dependencies": [],
+      "collections": [
+        "Gilpatrick"
+      ]
+    },
+    {
+      "file": "libraries/grove.blend",
+      "sha256": "e6b9ed61aa0b3ad54a56f05fff39195dbcaecf57a847ab1b98d6a95bf1de52bc",
+      "source": "outputs/grove/04f5ae2268ade416/scene.blend",
+      "source_sha256": "a1060cbf7bd3dbdf718cbd3e7ca3c5b8cbd1aa40323eab4d34bcda3c86b0f357",
+      "dependencies": []
+    },
+    {
+      "file": "libraries/herrick-library.blend",
+      "sha256": "010c496411b23bb7a3f52a49f97c10482467768222c54538c3517bdd07b1ba4a",
+      "source": "outputs/herrick-library/264efd8296f4cc22/scene.blend",
+      "source_sha256": "d08a6ded17fb85cf369d8758e3de4c74b37d432b4c103f0b16734e0bb8c7f5d9",
+      "dependencies": [],
+      "collections": [
+        "Herrick"
+      ]
+    },
+    {
+      "file": "libraries/herrick_lights-library.blend",
+      "sha256": "db8470e06151f9d79e7b48d5c4b9a46ffd8dd663c29b486b1c7e53de7182fa5e",
+      "source": "outputs/herrick_lights-library/4afed1a04e4cca87/scene.blend",
+      "source_sha256": "72bad388fd4024e97c61f859741e679e5f8a4300d654e5c002c3019ce427266f",
+      "dependencies": [],
+      "collections": [
+        "Herrick lights"
+      ]
+    },
+    {
+      "file": "libraries/herrick_room-library.blend",
+      "sha256": "9967596bd4ddbc5cd49a2a0ab4b0f9dd68825acbeca14b7f7f322fb3f21233a4",
+      "source": "outputs/herrick_room-library/3326af1468d91f0e/scene.blend",
+      "source_sha256": "23a8d1e36a9597bd5da4965759e3822b3aae4f7f6f60586bf7a5789fbd031720",
+      "dependencies": [],
+      "collections": [
+        "Herrick seats"
+      ]
+    },
+    {
+      "file": "libraries/higley-garden.blend",
+      "sha256": "9b57ac01941bf8084d4edc2c35be717ca1c1677f915c86bf1a5aba55b295b35b",
+      "source": "outputs/higley-garden/5ac986cf4757ffb9/scene.blend",
+      "source_sha256": "60237e7a696cbba967d0fcb5770a81951279a856445046a8bdf2cdf59ae1e28a",
+      "dependencies": [],
+      "collections": [
+        "Higley garden"
+      ]
+    },
+    {
+      "file": "libraries/higley-library.blend",
+      "sha256": "3c392a8150cf7905dd110e031e58f482790daa2e61e9617cb90b6132262d1745",
+      "source": "outputs/higley-library/a45ff111eea6446d/scene.blend",
+      "source_sha256": "2c0e11a01e37a57c86b45b1cadaf0bd551ab2b35f76d698745ce852065963a38",
+      "dependencies": [],
+      "collections": [
+        "Higley"
+      ]
+    },
+    {
+      "file": "libraries/hilltown-land--1_-1.blend",
+      "sha256": "b6856a0fd629bb301e31bd5ee088c2e8b9f623818f2f499adf169a5702c7a21c",
+      "source": "outputs/hilltown-land--1_-1/abca0c8131e94563/scene.blend",
+      "source_sha256": "53a5f680d6bc774e8a776469474b7daced465491f33403231ff1b3707a1bbaf7",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/coverage-1_-1-9a1521adcb3609.png"
+      ],
+      "collections": [
+        "Hill -1_-1"
+      ]
+    },
+    {
+      "file": "libraries/hilltown-land--1_0.blend",
+      "sha256": "2b673c6f14c8bf6a6d38f7d531d275912bec43ff928cbda111ca2c5740cf8f7b",
+      "source": "outputs/hilltown-land--1_0/de44f6712831b716/scene.blend",
+      "source_sha256": "c34883e2d8fc833fdffdadf6cabe59f1c3a5396e2d05519dcfefc722ab85d206",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/coverage-1_0-a21d44d2d30fe5.png"
+      ],
+      "collections": [
+        "Hill -1_0"
+      ]
+    },
+    {
+      "file": "libraries/hilltown-land-1_-1.blend",
+      "sha256": "146c5d178e9e62de5e0699fe02929e09d63b941b17185a177f58148c970a0fe7",
+      "source": "outputs/hilltown-land-1_-1/e01338ad949a005f/scene.blend",
+      "source_sha256": "15dafd10948b0a18652e009551ce86c9cd4092b596249b1c477d46f5424dffbb",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/coverage1_-1-41e709c8cdc769.png"
+      ],
+      "collections": [
+        "Hill 1_-1"
+      ]
+    },
+    {
+      "file": "libraries/hilltown-land-1_1.blend",
+      "sha256": "5a797809f5de916c825b1751410cb491160ba90dfcd1183ba917ac2c5cdfb0ea",
+      "source": "outputs/hilltown-land-1_1/959bb795874f96c4/scene.blend",
+      "source_sha256": "3d48a67d32ef297ecdf69457a702bad9b1ced4c0ca6d19e955a85be455525bdb",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/coverage1_1-0cb901f0ee325e.png"
+      ],
+      "collections": [
+        "Hill 1_1"
+      ]
+    },
+    {
+      "file": "libraries/hoaglin-library.blend",
+      "sha256": "9af0ba8eb0f40f12e765bf7190368446cfa4e077506a7feb3fa7a6a47053cb1d",
+      "source": "outputs/hoaglin-library/ed1a2c0acfd406df/scene.blend",
+      "source_sha256": "31a021022f40359a0178b88510c976c5dc5eaca74efd4d019eae7bfec6d9e019",
+      "dependencies": [],
+      "collections": [
+        "Hoaglin"
+      ]
+    },
+    {
+      "file": "libraries/hub_steps.blend",
+      "sha256": "76fde5da099bf7f12b6f5497e223c6b1829cf2e34b31bafd4a6175c9feacfc60",
+      "source": "outputs/hub_steps/6c0e41be5556b949/scene.blend",
+      "source_sha256": "72ef34f2990a662a64f130dd8c98edce3f2b43162e0ff18101611056afe23e08",
+      "dependencies": [],
+      "collections": [
+        "Mitchell flights"
+      ]
+    },
+    {
+      "file": "libraries/hub_track.blend",
+      "sha256": "4b4d9b662b562d1f3864396998465c9766289a200191fe30fb4761146ba66317",
+      "source": "outputs/hub_track/db188c65295e0f86/scene.blend",
+      "source_sha256": "e2ea8b15c1b2097f75e7521a782f3665105f5e2d7920264dc90babd4954771d3",
+      "dependencies": [],
+      "collections": [
+        "Fieldhouse walls"
+      ]
+    },
+    {
+      "file": "libraries/hub_west.blend",
+      "sha256": "2f874e89375d57a039c0d0640e3df8f13f2905749a69c0576ac28f94f12d86b6",
+      "source": "outputs/hub_west/b033a6d3c7203842/scene.blend",
+      "source_sha256": "6a2875df1e89e339d9b4f8fcbddceb3c99313096fcb5505c1e4465d9e0bd048a",
+      "dependencies": [],
+      "collections": [
+        "West gymnasium wings"
+      ]
+    },
+    {
+      "file": "libraries/huffman-hall.blend",
+      "sha256": "2186e130bf08d5a99bb705453ec80c73cab042d806efc95287c923144f720fb1",
+      "source": "outputs/huffman-hall/eda32086b807e5b2/scene.blend",
+      "source_sha256": "4b24e3820f3e18cc5d9fc6bfde1da5d9112226c66a00756526391e334a2497d3",
+      "dependencies": [],
+      "collections": [
+        "Huffman"
+      ]
+    },
+    {
+      "file": "libraries/king_center-library.blend",
+      "sha256": "0648d16ef2093f2100e1161e8b612ae76c3a7efa343bcf0d7f12870a4d9f1024",
+      "source": "outputs/king_center-library/c7b22805d15f9cb8/scene.blend",
+      "source_sha256": "a7da608f9dc0ee6d42a09220885b4a9269ddde2d25f891b4770aa30ac02f86fd",
+      "dependencies": [],
+      "collections": [
+        "King Center"
+      ]
+    },
+    {
+      "file": "libraries/king_commons-library.blend",
+      "sha256": "3ddfc460057b6755bdacf243c41419e94890f13c144950a58d86e4774f237f09",
+      "source": "outputs/king_commons-library/88ed4f98ea8da7c5/scene.blend",
+      "source_sha256": "666b6ae44214046beaea644b7b104383285beb911540cd631137a555ffc5c53c",
+      "dependencies": [],
+      "collections": [
+        "King commons"
+      ]
+    },
+    {
+      "file": "libraries/king_light-library.blend",
+      "sha256": "f8e755a517cdc530f99748555abbac96039fc87937bf84ecaff32803fd9e6285",
+      "source": "outputs/king_light-library/9f70aed6cf5c7418/scene.blend",
+      "source_sha256": "782d2af667447ffc5485cd81d66a211428cb0c5aec911b8c441ce610ac275499",
+      "dependencies": [],
+      "collections": [
+        "King lighting"
+      ]
+    },
+    {
+      "file": "libraries/knapp-library.blend",
+      "sha256": "4db2dc37bdfd00573186f70614987c2e9005bfa78fceb20d378389b3cdbcaec9",
+      "source": "outputs/knapp-library/3fa584e967f4031a/scene.blend",
+      "source_sha256": "c37cbb9251da5decf59c6ffbe3d67f9274f7a6bbf76fea8a6aefd84163f66db7",
+      "dependencies": [],
+      "collections": [
+        "Knapp"
+      ]
+    },
+    {
+      "file": "libraries/knobel-library.blend",
+      "sha256": "85a17dc0f4e3de84729d2062fa6fca226319bfb745d80d1afad1f4d5886cfc3f",
+      "source": "outputs/knobel-library/2c635e0504f7c8d9/scene.blend",
+      "source_sha256": "6410bb8a2512f05accf4f939e5bbd9e95bb8dce0aa9536b55e706ab5895bf835",
+      "dependencies": [],
+      "collections": [
+        "Knobel Hall"
+      ]
+    },
+    {
+      "file": "libraries/library-garden.blend",
+      "sha256": "6b303c41329589393fdafd85400b7f4da3102dec121287094b78cda85a3f16d4",
+      "source": "outputs/library-garden/ec459a3d57b78f49/scene.blend",
+      "source_sha256": "767e967e624a8b70dfa78b3ac387cf4fe40c6f9ef6d0aa81b75ac815baf443f3",
+      "dependencies": [],
+      "collections": [
+        "Library garden"
+      ]
+    },
+    {
+      "file": "libraries/library-lights.blend",
+      "sha256": "6e018ae23383ed1bc6704d5849b2e7c79355fab2e1d347adaf085111f928db94",
+      "source": "outputs/library-lights/8ecff4739ef5700a/scene.blend",
+      "source_sha256": "098cf40cd8f772f2cce7ffaddcb0f6f386d50f9924b6e2cead25b406dc92e580",
+      "dependencies": [],
+      "collections": [
+        "Library lights"
+      ]
+    },
+    {
+      "file": "libraries/livingston_court.blend",
+      "sha256": "ba63e366625765e647dd533233b509303730c8ffe2640df7a8f2d671e80e89a2",
+      "source": "outputs/livingston_court/028b15527a09f634/scene.blend",
+      "source_sha256": "1088784e2b51723a0d937983e1c9e2268da4bac96456d0993a9b65a58dc03ab0",
+      "dependencies": [],
+      "collections": [
+        "Livingston courts"
+      ]
+    },
+    {
+      "file": "libraries/livingston_light.blend",
+      "sha256": "5c312617782ff290114ec132844c4f9f1d96bf5ddfcc6b31154a1358e2767e33",
+      "source": "outputs/livingston_light/ab643fcae837a05b/scene.blend",
+      "source_sha256": "ecc607a551f7d775f2385e9bf85cd9ff65397372534dee1e08fe4f988deb10f0",
+      "dependencies": [],
+      "collections": [
+        "Livingston lighting"
+      ]
+    },
+    {
+      "file": "libraries/livingston_roof.blend",
+      "sha256": "55dca3170a359f65de487deafc5a1339d56562c148774300f704f5a12b160247",
+      "source": "outputs/livingston_roof/fbde046bd8de05ef/scene.blend",
+      "source_sha256": "dfc20e738997343215c24ff1ef43ea7fd3cb490c56b257fd3f8a5fd560242c71",
+      "dependencies": [],
+      "collections": [
+        "Livingston roof"
+      ]
+    },
+    {
+      "file": "libraries/lodge_house.blend",
+      "sha256": "04663e5051180fb1538d50422da9d56f4988bc894097a2466bd2f256869add11",
+      "source": "outputs/lodge_house/ce5a0b918fb5aec9/scene.blend",
+      "source_sha256": "7d2b7be3e104e74e38b9b0c2dd2e898b6b4f0e6c6224097cf063caf01c086fca",
+      "dependencies": [],
+      "collections": [
+        "Chamberlin lodge"
+      ]
+    },
+    {
+      "file": "libraries/lodge_south.blend",
+      "sha256": "53d7793397eb46170987d5844261f7ee6a934f743d6c89473ceef0002c190441",
+      "source": "outputs/lodge_south/bddbf7e3d4f58716/scene.blend",
+      "source_sha256": "78a2a31cfc94dae6439147eb5afb6fce08160066e0629585b5c5f023a29468e0",
+      "dependencies": [],
+      "collections": [
+        "Chamberlin lower residence"
+      ]
+    },
+    {
+      "file": "libraries/lodge_walk.blend",
+      "sha256": "7b3cb866325af93669b1c8ea81a945fd1d9eccc5ea34a75b07237b83988eb86e",
+      "source": "outputs/lodge_walk/2af9aa9f75d92f60/scene.blend",
+      "source_sha256": "fe5a92712e6acaf4500746e0fe276269a6f00512f95d8fb4581abeff4309570c",
+      "dependencies": [],
+      "collections": [
+        "Chamberlin walk"
+      ]
+    },
+    {
+      "file": "libraries/martin_hall-library.blend",
+      "sha256": "b8da2ad22d517164374158677a8bf61e8df190f966728562c7a828597afff298",
+      "source": "outputs/martin_hall-library/583f8ba8a613b310/scene.blend",
+      "source_sha256": "4cbbeb57ee1a8c808beefa6bc0fcb5d5b09e7210c7cece218be641829431698d",
+      "dependencies": [],
+      "collections": [
+        "Martin Hall"
+      ]
+    },
+    {
+      "file": "libraries/martin_light-library.blend",
+      "sha256": "5a2fef049c7e6132835e4e9a00a6ae9d0c427a163307d31df944bba2d42a8bf3",
+      "source": "outputs/martin_light-library/f59d7f061fa8bb6a/scene.blend",
+      "source_sha256": "8ca8964b555169dce7a5f319e9498c6ee17484a4071b88da2d21a9e478669c94",
+      "dependencies": [],
+      "collections": [
+        "Martin lighting"
+      ]
+    },
+    {
+      "file": "libraries/mitchell_court.blend",
+      "sha256": "ea143a15896de18bd2606f0be0fdbcdf576d090924d94acb2fa54338b4cff0ca",
+      "source": "outputs/mitchell_court/5c048a181ebde3b2/scene.blend",
+      "source_sha256": "1dfa1a9ac2063f44102e5761f33eefe6579265d7d671156a7627b5b221606491",
+      "dependencies": [],
+      "collections": [
+        "Mitchell forecourt"
+      ]
+    },
+    {
+      "file": "libraries/mitchell_desk.blend",
+      "sha256": "aa6cb842e29af0c5c3252bb6783b2465443d3e6d4913fbc962936e23834d0565",
+      "source": "outputs/mitchell_desk/7ef50da9abaf999c/scene.blend",
+      "source_sha256": "fb0505369ef7768a536f0935ff26e393499c478ca144c8454d4d6b1c48943ddd",
+      "dependencies": [],
+      "collections": [
+        "Mitchell lobby"
+      ]
+    },
+    {
+      "file": "libraries/mitchell_finish.blend",
+      "sha256": "37e4e2dd5e21e1f3f34350dc75a92005873663b35ecae6a841d1a95614c9f2b8",
+      "source": "outputs/mitchell_finish/9bfbeff7b10244fe/scene.blend",
+      "source_sha256": "3768342175498e605735d5714bf810b32dc5f5653dabd1b0e9812e5ad6e63792",
+      "dependencies": [],
+      "collections": [
+        "Mitchell centre"
+      ]
+    },
+    {
+      "file": "libraries/mitchell_lantern.blend",
+      "sha256": "5def31bd136463cd041d9f728492c5552300ec2e0a6291615bb5852dd174f21e",
+      "source": "outputs/mitchell_lantern/550a6f51f814ec4b/scene.blend",
+      "source_sha256": "7d26a30c95df694cad7eb0530f4a796fc4c481f0cb51db2e5785203d99458581",
+      "dependencies": [],
+      "collections": [
+        "Mitchell interior light"
+      ]
+    },
+    {
+      "file": "libraries/mitchell_portal.blend",
+      "sha256": "1fdd961fae1426767f902c846266402ec058af943a9b8f1a2c6b6dfd37f8ec00",
+      "source": "outputs/mitchell_portal/6a9c3d661c20e910/scene.blend",
+      "source_sha256": "306e9b70dc60d06343fbf0c7e3da01014256383c9b0f88b688e6b4231423272a",
+      "dependencies": [],
+      "collections": [
+        "Entry screen"
+      ]
+    },
+    {
+      "file": "libraries/mitchell_wash.blend",
+      "sha256": "a7444ff2114fb1a3c1d488c71ddf7cc084bece6bf71327407e76a6040986420d",
+      "source": "outputs/mitchell_wash/0aada6175a99f4bf/scene.blend",
+      "source_sha256": "8baf679be7eb4f486d364e1ac5d41b1aced7a1931e947073e12fc51a502246b6",
+      "dependencies": [],
+      "collections": [
+        "Entry lamps"
+      ]
+    },
+    {
+      "file": "libraries/moon_light.blend",
+      "sha256": "9522202f3dff5ff1722d6e0583a73a66f7d4afc251f91241ec1b514bde1159d9",
+      "source": "outputs/moon_light/7519d486c3db0f1d/scene.blend",
+      "source_sha256": "1dd00190b60cc48024ea5138318a96b138a65bb492730516134c2b6e91dcce7f",
+      "dependencies": [],
+      "collections": [
+        "Moon fixtures"
+      ]
+    },
+    {
+      "file": "libraries/moon_patios.blend",
+      "sha256": "313c6cfde2995daca3a151ee79141b057a31e055855ec3fc26db4d29dd3bc42f",
+      "source": "outputs/moon_patios/2da5abc7fa7abe3f/scene.blend",
+      "source_sha256": "262d8ee1e33e4fd1427a344186a27fa72db085d7c114d54e49014060ca187ae3",
+      "dependencies": [],
+      "collections": [
+        "Moon patios"
+      ]
+    },
+    {
+      "file": "libraries/moon_rooms.blend",
+      "sha256": "758f66e3a28e2676ceb16eaaaedd6183ff2743ba237751966d3eb3f6d0ac8bfc",
+      "source": "outputs/moon_rooms/375c0ec30f3cd569/scene.blend",
+      "source_sha256": "00591b4c31fe4a561b4026380818199c5915dc35284aacee3ab1cab5e836573e",
+      "dependencies": [],
+      "collections": [
+        "Moon rooms"
+      ]
+    },
+    {
+      "file": "libraries/moon_shell.blend",
+      "sha256": "650344af7265d39be518eeb2809135a72ad7bead88d627a1b4a20c34eaa28fff",
+      "source": "outputs/moon_shell/c4942a388719cc8e/scene.blend",
+      "source_sha256": "21b699dea550b7c8976d4518958f361b57fd56596b470ed7926a00c676122777",
+      "dependencies": [],
+      "collections": [
+        "Moon Hall"
+      ]
+    },
+    {
+      "file": "libraries/morgan-library.blend",
+      "sha256": "e0ea62d5e33ed0e0963a0ab1881a6344587bdc00442b592fe7c14da35669464f",
+      "source": "outputs/morgan-library/badb0b1bdbf2c0db/scene.blend",
+      "source_sha256": "c3c12de27915a50230f9d88a6c3f8db010c75033724b5031ca3c8e21cfe1ac15",
+      "dependencies": [],
+      "collections": [
+        "Morgan"
+      ]
+    },
+    {
+      "file": "libraries/mudd-library.blend",
+      "sha256": "78e585629a6e0c56462769f6a90e4ab83af9614d79e2e4d529a79942fc592a74",
+      "source": "outputs/mudd-library/c089c37ef1030ac3/scene.blend",
+      "source_sha256": "6e64d48feff8d721791d3401ebedb71e93e3479b092edfe3c0938b941170740e",
+      "dependencies": [],
+      "collections": [
+        "Mudd"
+      ]
+    },
+    {
+      "file": "libraries/mulberryrow2_annex.blend",
+      "sha256": "eb5c69a94ac566bd0df808af6634b593545e48eba723cac65b685ed4c78c8995",
+      "source": "outputs/mulberryrow2_annex/4fa6521beff4d899/scene.blend",
+      "source_sha256": "3b361d5a001147a63d03f7c12d11855617c196e9a194c9ce3d0dd9b0fee27d28",
+      "dependencies": [],
+      "collections": [
+        "Annex exterior"
+      ]
+    },
+    {
+      "file": "libraries/mulberryrow2_monomoy.blend",
+      "sha256": "f7bbacb2ab1dbf79945d9900e602cfa76b9e46c23ef3a6eda95a3a121db25df1",
+      "source": "outputs/mulberryrow2_monomoy/fb65dc037564738f/scene.blend",
+      "source_sha256": "5feac2610ff81caa55c286d8f632fa5035fd71e4f85d9cb7bd41a204f1b7df1e",
+      "dependencies": [],
+      "collections": [
+        "Monomoy exterior"
+      ]
+    },
+    {
+      "file": "libraries/mulberryrow3_arts.blend",
+      "sha256": "8f8e60607769371bfc5b35bac83cbac452f6c73e1c5c6e4addbc9f0120b12f81",
+      "source": "outputs/mulberryrow3_arts/690b09b8732bcb90/scene.blend",
+      "source_sha256": "0eed8968e6010b529b40c79f788a8adecbbc5893d2fe8e23bd97e8aaa8d31094",
+      "dependencies": [],
+      "collections": [
+        "Arts House exterior"
+      ]
+    },
+    {
+      "file": "libraries/mulberryrow4_theta.blend",
+      "sha256": "32da0c45025b49b103b5c2224a1e4d1221bf97adaa04659f7f4e7e5f1835e4a1",
+      "source": "outputs/mulberryrow4_theta/9a4c60b87f60f820/scene.blend",
+      "source_sha256": "cbba4a8d5d1e0bc2797483aa798e37de6f3d5135cc58b13a36a6af4df68cf004",
+      "dependencies": [],
+      "collections": [
+        "Kappa Alpha Theta hypothetical high sills"
+      ]
+    },
+    {
+      "file": "libraries/mulberryrow5_cinema.blend",
+      "sha256": "7a309cc364e984e88b9cefb0b6616be9b1f8a726a9f1eacf766699a3c675eca0",
+      "source": "outputs/mulberryrow5_cinema/3b9c078e30f67bab/scene.blend",
+      "source_sha256": "5e53d42fa64879bd786787f4882f9c444a5d6b5dfff802298ba21d721d0502a1",
+      "dependencies": [],
+      "collections": [
+        "Cinema House district sill study"
+      ]
+    },
+    {
+      "file": "libraries/mulberryrow5_mix.blend",
+      "sha256": "50c97bc7467873157629818d2935a87297ca88a9c05f67af090acd645d87d0ad",
+      "source": "outputs/mulberryrow5_mix/6f9c5d3cff0e8add/scene.blend",
+      "source_sha256": "72aef091ef65bf7e36cc7204ee10a0bad1c643d11d7ed1b0d919d8c3ddbb55b2",
+      "dependencies": [],
+      "collections": [
+        "Mulberry House district sill study"
+      ]
+    },
+    {
+      "file": "libraries/northloop2_preston.blend",
+      "sha256": "6f7d5c1bebe2b32c3b304c42f5528398d681ee2a393063e0c6433ceaca35945c",
+      "source": "outputs/northloop2_preston/3a4126d4d6a7cb30/scene.blend",
+      "source_sha256": "bbde3d00c24f3f8a7a45e396cca534801b50f2125e6934f626cca446c1eb28d3",
+      "dependencies": [],
+      "collections": [
+        "Preston exterior"
+      ]
+    },
+    {
+      "file": "libraries/northloop4_grade_morrow.blend",
+      "sha256": "63b6d0cdae5cda0fad79bd523c4dbf0380114cfeb60a1669821a9b2f344ac742",
+      "source": "outputs/northloop4_grade_morrow/7a1c27f170b32008/scene.blend",
+      "source_sha256": "8e6d4351251cf2c5d32758fab26cec1b9e87021a979cd21081a3f5474987032a",
+      "dependencies": [],
+      "collections": [
+        "Installed North Loop morrow"
+      ]
+    },
+    {
+      "file": "libraries/northloop4_grade_schaff.blend",
+      "sha256": "daf75bdc3407c2dcbc98fcd9412fe7dd9ee22f8cdb6cf1e68d4c541b2394e1b0",
+      "source": "outputs/northloop4_grade_schaff/396aabdba078d6eb/scene.blend",
+      "source_sha256": "82eef57ce40b614b42b987b581cbe43622edaa75be4309794faebec02240a9cc",
+      "dependencies": [],
+      "collections": [
+        "Installed North Loop schaff"
+      ]
+    },
+    {
+      "file": "libraries/northloop4_kappa.blend",
+      "sha256": "aaa1beb2b8bbe94940e80fa3f082b4455b161f0f27ef355df25c548218b16c54",
+      "source": "outputs/northloop4_kappa/8524b607a2f340cc/scene.blend",
+      "source_sha256": "8a7d37e8d6daa10b00ceee2a43975c39c91d8f85db6a8e57f3ca5a26adc79dfe",
+      "dependencies": [],
+      "collections": [
+        "Installed North Loop kappa"
+      ]
+    },
+    {
+      "file": "libraries/northloop4_moshier.blend",
+      "sha256": "54726377f2c302b98d43f538a632cd66e9abadf9e6387989cb7733d517ebe12c",
+      "source": "outputs/northloop4_moshier/c7fcc61ede7db8f2/scene.blend",
+      "source_sha256": "3769f3bb2ad0797129ab85de6c2dcd0cf0e322af1ebe21661ede4cc20a402b38",
+      "dependencies": [],
+      "collections": [
+        "Installed North Loop moshier"
+      ]
+    },
+    {
+      "file": "libraries/northloop4_sigma.blend",
+      "sha256": "0579046364539c15710c77b2dc37e155c2de7756c9e21e42a1fa7e2e603ed03e",
+      "source": "outputs/northloop4_sigma/22d1453ca853b315/scene.blend",
+      "source_sha256": "8baad0831d6b77b546f2c5ca5380efbfb455dae662243801929a14a7727c9ad6",
+      "dependencies": [],
+      "collections": [
+        "Installed North Loop sigma"
+      ]
+    },
+    {
+      "file": "libraries/oak.blend",
+      "sha256": "439d1cef2c7a9decd4243e3b19e7a7aac1cea27e98ab6476b1116c2d93c0b1cb",
+      "source": "outputs/oak/f95608f437fdc049/scene.blend",
+      "source_sha256": "c015f46abdd193ab6c09339c7ff02426061a1b46a9e50182dfbcd3f115f8de7c",
+      "dependencies": []
+    },
+    {
+      "file": "libraries/observatory.blend",
+      "sha256": "3d6431b31633fcebf8030a60120e0a9d811e77f1fed167841daa42eea08a4413",
+      "source": "outputs/observatory/a631e00dd345723b/scene.blend",
+      "source_sha256": "bc45dc40605560861e722be3b5796a89bd64d2f8da69d2562aa650cb6aefbb53",
+      "dependencies": [],
+      "collections": [
+        "Observatory"
+      ]
+    },
+    {
+      "file": "libraries/olinwest2_olin.blend",
+      "sha256": "8b7fd936120876bd1aa0dbfd0e6d9f1919c49cabb4bccd8ec14c4ffecd9059d5",
+      "source": "outputs/olinwest2_olin/8f032d8d674455f7/scene.blend",
+      "source_sha256": "567c43b7c13fd1d1e26b768567eca1d6cdef82aec6f2b587e7f6fadb482301ec",
+      "dependencies": [],
+      "collections": [
+        "Olin science exterior"
+      ]
+    },
+    {
+      "file": "libraries/olinwest2_talbot.blend",
+      "sha256": "e66f60e0f5e50c7e72f2b180b6ae2c0778a5be4e94f3b27696adbc1ad6b3be59",
+      "source": "outputs/olinwest2_talbot/90bff59aef608b0b/scene.blend",
+      "source_sha256": "3940bcc3e266b3333ddc39477ff497c5dc67116852358bdcc76d84f9b00afebe",
+      "dependencies": [],
+      "collections": [
+        "Samson Talbot exterior"
+      ]
+    },
+    {
+      "file": "libraries/parcel8-land.blend",
+      "sha256": "bcfac4ad60fa8456068de3462a664a3a10d9a01d60d058d0ad029846da22aaf3",
+      "source": "outputs/parcel8-land/c4cdc2060cc32bb7/scene.blend",
+      "source_sha256": "e1198eb77928306f5d9a15d9802a54301fc0cc4379516acb539f57b67568f5f9",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/coverage0_-1-6b23a64e4fdd12.png"
+      ],
+      "collections": [
+        "Hill 0_-1"
+      ]
+    },
+    {
+      "file": "libraries/preston_walk.blend",
+      "sha256": "262746eeda8758d30ed303eae80560da8c3509a05d9ba6035051337742f6808a",
+      "source": "outputs/preston_walk/146fd4a02248c758/scene.blend",
+      "source_sha256": "ae1e6f2ce98e6b863757de0da2090d1345e79d88fd896ede8c5ebbe9a565bf7e",
+      "dependencies": [],
+      "collections": [
+        "Preston walk"
+      ]
+    },
+    {
+      "file": "libraries/reese-library.blend",
+      "sha256": "601a570be9fc76ffdf7de9e4b4db777431607e321ba22cb223cd153f27912274",
+      "source": "outputs/reese-library/b4011c34ef2af0a7/scene.blend",
+      "source_sha256": "3087fa15952616f4fe5e036870c146223416bb10d18ec396e910de3d90004d99",
+      "dependencies": [],
+      "collections": [
+        "Reese"
+      ]
+    },
+    {
+      "file": "libraries/refractor.blend",
+      "sha256": "f1c745f786b9d613abdb72f1a33ca49ffe44708332efcf8b135d3aec3fcf25a4",
+      "source": "outputs/refractor/4060016840f356e0/scene.blend",
+      "source_sha256": "d013f30f285206d5d7ae2ef04186907e3167a46ac328a1a8cc2498c1d4ebf262",
+      "dependencies": [],
+      "collections": [
+        "Nine inch refractor"
+      ]
+    },
+    {
+      "file": "libraries/rose_canopy.blend",
+      "sha256": "ebf1b824b285048649de00da1b9f9d368189efeb05ea1cb9ce441a136806c928",
+      "source": "outputs/rose_canopy/98c3c04f423ebfd1/scene.blend",
+      "source_sha256": "087384543ba23e15270038402ec4db79bb877d2b70ff9ecda8995c54abc8156a",
+      "dependencies": [
+        "libraries/oak.blend"
+      ],
+      "collections": [
+        "North Pearl trees"
+      ]
+    },
+    {
+      "file": "libraries/rose_garden.blend",
+      "sha256": "fabfec764210021cdde65377c3b01940a35b20c46dbaab47ca552080a5ae8517",
+      "source": "outputs/rose_garden/a11ec9cc9f476c3d/scene.blend",
+      "source_sha256": "90c079128f3b72073933c18ace6d0bd97bbc156e673224f0e6f55d5aff1b13fc",
+      "dependencies": [],
+      "collections": [
+        "Rose planting"
+      ]
+    },
+    {
+      "file": "libraries/rose_porch.blend",
+      "sha256": "25183432b2d52fcc5fde3dca1b2a0425f58610791cdfe3e1d5a1717deac3e8b0",
+      "source": "outputs/rose_porch/fa8e29276c13f840/scene.blend",
+      "source_sha256": "d9c88dcc24d59d774bb05bfe32817b2cb3611fe1e7e476e9a980afa6b559c073",
+      "dependencies": [],
+      "collections": [
+        "Rose veranda"
+      ]
+    },
+    {
+      "file": "libraries/rose_roof.blend",
+      "sha256": "987dc303baa2292e2338c9b53513191fc5d4ef1c3edc3344e3003a3989a98618",
+      "source": "outputs/rose_roof/d08746e88f6c3366/scene.blend",
+      "source_sha256": "6403bc880b7c681a06af47fd44af82406eba1f6d7d8647d8aec464eec7563c9e",
+      "dependencies": [],
+      "collections": [
+        "Rose roofs"
+      ]
+    },
+    {
+      "file": "libraries/rose_shell.blend",
+      "sha256": "04844da8c12fa0ae3a32c46ae909676fcbf5e4744815e58dce78b8b57e06e588",
+      "source": "outputs/rose_shell/b6bf6bc535005eb7/scene.blend",
+      "source_sha256": "249da3a87ac8f9583dd492b61401ab0692e572d54a213cee891cf9b603783c33",
+      "dependencies": [],
+      "collections": [
+        "Rose walls"
+      ]
+    },
+    {
+      "file": "libraries/sawyer-hall.blend",
+      "sha256": "f423c6b1d2097be30202f7b6ad8b286621844faaba17d831b8536b299a4d0bb0",
+      "source": "outputs/sawyer-hall/3a437da4a2b6990a/scene.blend",
+      "source_sha256": "94f7658591805968c897609f8d249e0460bfb088c1b3b123ebdb06a01be6d1a1",
+      "dependencies": [],
+      "collections": [
+        "Sawyer"
+      ]
+    },
+    {
+      "file": "libraries/shaw-hall.blend",
+      "sha256": "83d6e03db411290c296bef4d314c062d916cb4adf11a6c0666b88d40b4fb5ee1",
+      "source": "outputs/shaw-hall/dc0a33c7aae2492c/scene.blend",
+      "source_sha256": "2ea4539087ba11a3dd6beac60123d9a5a6606588b96c19f1550be0de7ac9de50",
+      "dependencies": [],
+      "collections": [
+        "Shaw"
+      ]
+    },
+    {
+      "file": "libraries/shepardson-hall.blend",
+      "sha256": "bc57af86b58ffc2bf2501fed60ea3793694eb560ccfa13a01e27240dbc3104d5",
+      "source": "outputs/shepardson-hall/2c2162409b7ff47a/scene.blend",
+      "source_sha256": "cc381ca3145547575e875708578d9d53fa4e1dd57aecd55e3d6de35c2dcfe0c4",
+      "dependencies": [],
+      "collections": [
+        "Shepardson"
+      ]
+    },
+    {
+      "file": "libraries/shorney-library.blend",
+      "sha256": "da6a0724f50717be95471dc196de5d0a659100ae20f3650c2b8e5ac06ebd2bf2",
+      "source": "outputs/shorney-library/0b28c298b83c542b/scene.blend",
+      "source_sha256": "941e0caf44167e0ff397d8499b7e76b3b1cf5aee595fdee06f35a91b91251e00",
+      "dependencies": [],
+      "collections": [
+        "Shorney"
+      ]
+    },
+    {
+      "file": "libraries/shorney_lamps-library.blend",
+      "sha256": "19cbbbbddbaefd95d5c493bb26b0d689c74e840c28f8bc0299d63123c522a108",
+      "source": "outputs/shorney_lamps-library/a4d448473cf1dd4a/scene.blend",
+      "source_sha256": "b1f49c282b5979395f4d00c5f4bd4db2a82beab5f1c8a5d722e9311c13fd66fc",
+      "dependencies": [],
+      "collections": [
+        "Shorney pendants"
+      ]
+    },
+    {
+      "file": "libraries/silverstein_court.blend",
+      "sha256": "9f86754508d2383c128df7a2c92853c6d4362a2bbbaf1221bd836869434b7f6c",
+      "source": "outputs/silverstein_court/2483ae0189868a4a/scene.blend",
+      "source_sha256": "bb8845e0e4781625389c78adfa1521b241769428f81f1b56f30ab6184fec4d7a",
+      "dependencies": [],
+      "collections": [
+        "Silverstein bridges"
+      ]
+    },
+    {
+      "file": "libraries/silverstein_garden.blend",
+      "sha256": "7e4e41b4f052edba374771815671667256112ed89e89f58b249dce09c2363104",
+      "source": "outputs/silverstein_garden/6903f24f901b4f29/scene.blend",
+      "source_sha256": "3154131300ef401b37f3304f3be188139b6b9ea09885c0a42b8162e2a66109e3",
+      "dependencies": [],
+      "collections": [
+        "Silverstein garden"
+      ]
+    },
+    {
+      "file": "libraries/silverstein_light.blend",
+      "sha256": "8b90957d489c0cabef0c98ffe30066bad98a32c59649fce920486f451bbf8c99",
+      "source": "outputs/silverstein_light/fab8313f3768671d/scene.blend",
+      "source_sha256": "1721e21da87282c72f1070a94db7fdf10092e4ddd70733d985cbc5e0cb2af216",
+      "dependencies": [],
+      "collections": [
+        "Silverstein lights"
+      ]
+    },
+    {
+      "file": "libraries/silverstein_room.blend",
+      "sha256": "90db2bb018fb494e6be60b03d581dc36cbfe72f59cae7558b224a4a1e19c5023",
+      "source": "outputs/silverstein_room/650eba4df4ffa054/scene.blend",
+      "source_sha256": "48b69d2ad72e71cd09b8ca16a6178f3afe997c594e65103c156e54493724d48f",
+      "dependencies": [],
+      "collections": [
+        "Silverstein commons"
+      ]
+    },
+    {
+      "file": "libraries/silverstein_shell.blend",
+      "sha256": "525dd365a74ac2277dc678b4f9eb2962d505408600a2016817aa25cc30fa33db",
+      "source": "outputs/silverstein_shell/ed7160731b176849/scene.blend",
+      "source_sha256": "6ffca295c4c270334371fcb010111e8b82a6d228e643facf5c46189a3ee84b29",
+      "dependencies": [],
+      "collections": [
+        "Silverstein wings"
+      ]
+    },
+    {
+      "file": "libraries/slayter-library.blend",
+      "sha256": "7e0c2125fd6700933284d34608464cf0b312116075460e76972394926f625342",
+      "source": "outputs/slayter-library/76be9f433d1d0fdd/scene.blend",
+      "source_sha256": "ae3bb1fd2db824226ab0bf4a2309ff97971b02d42b3bbf4645cd937a4bbcc9cb",
+      "dependencies": [],
+      "collections": [
+        "Slayter"
+      ]
+    },
+    {
+      "file": "libraries/smith-library.blend",
+      "sha256": "7c1917b8ecd49c7bbf251e3c8844b17ecb23008585481ab0a27b987fb1cefce1",
+      "source": "outputs/smith-library/c4ddc4844fd83c16/scene.blend",
+      "source_sha256": "be9a5834fb676e655250bf3acb0427af84275665a624d891fc838d16a4b24b82",
+      "dependencies": [],
+      "collections": [
+        "Smith"
+      ]
+    },
+    {
+      "file": "libraries/south8_house.blend",
+      "sha256": "c85d49977a7087023d71519c2e0e86d62a29aad8d3c61db0168d8cae2ccc3a84",
+      "source": "outputs/south8_house/34692a4f63494e79/scene.blend",
+      "source_sha256": "a3a2a00861ed2fe6ecacef9400afc1506571feae932fc0d2935eea9d3fffa72f",
+      "dependencies": [],
+      "collections": [
+        "110 North Mulberry exterior trial"
+      ]
+    },
+    {
+      "file": "libraries/stadium-land--1_2.blend",
+      "sha256": "0a9b36d82364c0c447d95c13f424b42d30219d225c31dab0152e41d07edcc97b",
+      "source": "outputs/stadium-land--1_2/bd04b6d6cf67be2e/scene.blend",
+      "source_sha256": "53283dcd3c6e953ed37d8de2d3c9e9e8810a41ba814a921d0184662549059f4a",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/coverage-1_2-1d3d7c8e64bf04.png"
+      ],
+      "collections": [
+        "Hill -1_2"
+      ]
+    },
+    {
+      "file": "libraries/stadium-land-0_1.blend",
+      "sha256": "ab0601f37973d9209f649282ca0cf928386c69694d50401f3f2fe163a303811e",
+      "source": "outputs/stadium-land-0_1/575e7b11e2b2d627/scene.blend",
+      "source_sha256": "48717f20386d486f6c447df7007a0a9e587821a3e0cfab6633015b55378e815a",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/coverage0_1-b2f6fb10572f90.png"
+      ],
+      "collections": [
+        "Hill 0_1"
+      ]
+    },
+    {
+      "file": "libraries/stadium-land-0_2.blend",
+      "sha256": "568d4287e41f90c81df3ec2ad443fad13da35a9fa05b804ebdab819210bf4401",
+      "source": "outputs/stadium-land-0_2/6666cd4cc626fbe5/scene.blend",
+      "source_sha256": "90cfca766f3c6bf2643d101da861b0c0361f84e38832496085ae56aec811af82",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/coverage0_2-81023d04659f0d.png"
+      ],
+      "collections": [
+        "Hill 0_2"
+      ]
+    },
+    {
+      "file": "libraries/stadium_equip.blend",
+      "sha256": "20239afb7ed37a77cdf2aa056facbfe7f36ac3c0e9298d1ca4f61a59d505b85d",
+      "source": "outputs/stadium_equip/1d52255c81dcd9e9/scene.blend",
+      "source_sha256": "c0493fad6631471939b237d8a5e38252409e0d29ab22a064142d6abf0955f5a6",
+      "dependencies": [],
+      "collections": [
+        "Kienzle-Hylbert • perimeter"
+      ]
+    },
+    {
+      "file": "libraries/stadium_turf.blend",
+      "sha256": "f1af620e27d5073431589a6feec03e9f19565f49c0becbdf805ecc0400e94aa1",
+      "source": "outputs/stadium_turf/afb23bed2ad07b2b/scene.blend",
+      "source_sha256": "f4cc7a867335888bcf9e191f4bfb340584d2e944dd8850dca0ff459d4c4930d7",
+      "dependencies": [],
+      "collections": [
+        "Barclay-Thomsen • inlaid turf"
+      ]
+    },
+    {
+      "file": "libraries/standfit.blend",
+      "sha256": "ef5ed1359d27deaaa2d3087b026b10fc62a967495e051b06fcaa1d2e339990eb",
+      "source": "outputs/standfit/95cbdfd21f56a15c/scene.blend",
+      "source_sha256": "048dce354435d3d1f7e38338be53c5300ac817f111ffdfb078fd26807cb6f8c1",
+      "dependencies": [],
+      "collections": [
+        "South stands and press study"
+      ]
+    },
+    {
+      "file": "libraries/sunset_block.blend",
+      "sha256": "9c370f5801aa2a0d6f2a353667ad74222150442a92908d4e0419258ec88ac94f",
+      "source": "outputs/sunset_block/2e710939bc1a7024/scene.blend",
+      "source_sha256": "3012b39e7c5fdddee5962e1f684f190325a7e89c8600a381171f2cb6f905fdc2",
+      "dependencies": [],
+      "collections": [
+        "Sunset apartments"
+      ]
+    },
+    {
+      "file": "libraries/sunset_brown.blend",
+      "sha256": "f5cf5100246d6d376a998d28cc6d246a4fbda7b16617bf04b7e48c020490305c",
+      "source": "outputs/sunset_brown/27b058018393c767/scene.blend",
+      "source_sha256": "421fef816160aa20fe8c49db66e4879f2ea0f929cacbe2fde62f07d5b09bba15",
+      "dependencies": [],
+      "collections": [
+        "Brown entrance"
+      ]
+    },
+    {
+      "file": "libraries/sunset_good.blend",
+      "sha256": "20a9214b6bacefc11a77b05e9ecacf0e68152675f00eab55727c320f01dec72c",
+      "source": "outputs/sunset_good/abaf74787f37a7a2/scene.blend",
+      "source_sha256": "1b57ef1f624396828bc0cf631f70e62dce39d41a1623fa1965ef0c8cfa77d143",
+      "dependencies": [],
+      "collections": [
+        "Good entrance"
+      ]
+    },
+    {
+      "file": "libraries/sunset_myers.blend",
+      "sha256": "3d00b1b45c3c31acf4717ad22f428c65cb030035e2a82f9e7984b5383594d3b5",
+      "source": "outputs/sunset_myers/fefdf02cfbd78791/scene.blend",
+      "source_sha256": "4a4d99d7f45a8c2d93345bd2441b31205d6f23f18663b496dae975ad6d967fff",
+      "dependencies": [],
+      "collections": [
+        "Myers entrance"
+      ]
+    },
+    {
+      "file": "libraries/sunset_pratt.blend",
+      "sha256": "b88292f1d0c9da2433a510c93e466404080133e4397ac36f6549480a5659aed4",
+      "source": "outputs/sunset_pratt/ae74c0c69a48ceab/scene.blend",
+      "source_sha256": "0da754d3702117d4470a46108275d25ded2ce4538cd7bdf96c335b1239d39499",
+      "dependencies": [],
+      "collections": [
+        "Pratt entrance"
+      ]
+    },
+    {
+      "file": "libraries/sunset_roof.blend",
+      "sha256": "458f40ebd26e5542fc2999f11286c7c8c3812915a01b3b9b4e675057de9a8d93",
+      "source": "outputs/sunset_roof/1e9a42caabfcbe5a/scene.blend",
+      "source_sha256": "252340adf2f7c15e158541435b2c63f1ba71a826f8a6b2afe528ae4ef54987ea",
+      "dependencies": [],
+      "collections": [
+        "Apartment roof"
+      ]
+    },
+    {
+      "file": "libraries/sunset_stack.blend",
+      "sha256": "cbe7853eafbae1d881f9a93b8258c1b8b07fd21384494f4a61153fb4c1ea11f3",
+      "source": "outputs/sunset_stack/e8c012f15f81d37a/scene.blend",
+      "source_sha256": "49fabf6be940649ef6f88d4641b7480b553a76ec2613abc58b125c798f0569c7",
+      "dependencies": [],
+      "collections": [
+        "Twin flues"
+      ]
+    },
+    {
+      "file": "libraries/sunset_sunset.blend",
+      "sha256": "e8908c1928f0a3ba7b59ee3726fbd4ed7f759edccbeea1ec9a452e061f37ce0f",
+      "source": "outputs/sunset_sunset/4f50f09a1b7ab204/scene.blend",
+      "source_sha256": "38751d663458f07955af443c8091edf08764248b8b42b6d2d8e6c3d789e4b908",
+      "dependencies": [],
+      "collections": [
+        "Sunset entrance"
+      ]
+    },
+    {
+      "file": "libraries/swasey-hall.blend",
+      "sha256": "49bae5363d42fafec764103d0d744d16610c7a6c7e15d02afcea694230800fa9",
+      "source": "outputs/swasey-hall/895d0ecceb76b41c/scene.blend",
+      "source_sha256": "03efd0764426bf081efedbc80124d7ac33cbe0f652af86ea2469e4dccef01709",
+      "dependencies": [],
+      "collections": [
+        "Sanctuary"
+      ]
+    },
+    {
+      "file": "libraries/swasey-lights.blend",
+      "sha256": "c7e7901226017a420cf5a504ccbe74eed328646fbabe639f7ae0e99c346c921d",
+      "source": "outputs/swasey-lights/f7102de46f5cee6c/scene.blend",
+      "source_sha256": "c6354fce18baa026ce0ec35402a85220e69b9b806248445b35f6b7886275a431",
+      "dependencies": [],
+      "collections": [
+        "Chapel lighting"
+      ]
+    },
+    {
+      "file": "libraries/tank_e-library.blend",
+      "sha256": "8bdd32a2b8d643defe1ddd0e28ba6d606e1d31797d85f0eba9f20a6b7fd467c3",
+      "source": "outputs/tank_e-library/370104849dee2726/scene.blend",
+      "source_sha256": "3376fc4a4bba5eedaa9e282c10d86beda8963faaacffcfb3e072aa0ed5efb512",
+      "dependencies": [],
+      "collections": [
+        "Water tank E"
+      ]
+    },
+    {
+      "file": "libraries/tank_w-library.blend",
+      "sha256": "f2ba872410033114d2a2fffbb65d267435d89c2bdd8871620afe2f9d455aa31b",
+      "source": "outputs/tank_w-library/61f3bbd2838b6561/scene.blend",
+      "source_sha256": "1e871cb162144476947985e02e90e09f5257b08577643331e4af040e1277a575",
+      "dependencies": [],
+      "collections": [
+        "Water tank W"
+      ]
+    },
+    {
+      "file": "libraries/taylor_house.blend",
+      "sha256": "66f6c133772438bad4d39741ad664be4839f6e4b9486ce686d4be09c5377f32c",
+      "source": "outputs/taylor_house/bdeee086567bdada/scene.blend",
+      "source_sha256": "42cebc561ad3ea11b5e0e3bffd650c7f8eab6fe6721912dc806940d485c1be75",
+      "dependencies": [],
+      "collections": [
+        "Taylor House"
+      ]
+    },
+    {
+      "file": "libraries/taylor_road.blend",
+      "sha256": "b6b2f57fdfe9ca991669796533ec000110bb72b162c8a730a65d7921f52f5782",
+      "source": "outputs/taylor_road/cef0a5b9c242bc24/scene.blend",
+      "source_sha256": "726bfac7f4c5103e1a6832b7af42041c23bb75ee0b4294ae6ddb64699f0f2463",
+      "dependencies": [],
+      "collections": [
+        "Taylor approach"
+      ]
+    },
+    {
+      "file": "libraries/terrace.blend",
+      "sha256": "0d0bfbfe81db3b01d00ce56d0abaae36500270240214b22b1c2c56e9d3e82d5e",
+      "source": "outputs/terrace/ba68a934fccbeade/scene.blend",
+      "source_sha256": "8e8419112c1978a5dc607f853b0ec9eea1f254a4b5f7c426b4079a3edf6067b3",
+      "dependencies": [],
+      "collections": [
+        "Terrace"
+      ]
+    },
+    {
+      "file": "libraries/tile-2_0.blend",
+      "sha256": "098a459fd84b052feada1cca6bb1ce0290ce6425fd5adb6b32ae4185a3aed436",
+      "source": "outputs/tile-2_0/923fbdb769ead736/scene.blend",
+      "source_sha256": "e4d18a2e64464aeb22730f252caa458c639d586456be0cdf66cc893ab27f15c7",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/coverage-2_0-d8e97993a85633.png"
+      ],
+      "collections": [
+        "Hill -2_0"
+      ]
+    },
+    {
+      "file": "libraries/tile-2_1.blend",
+      "sha256": "44074d674d819c0927eac832e5453018b40bfbf291e73c0b9e56c5efa0c02180",
+      "source": "outputs/tile-2_1/9ce423e0f34e684d/scene.blend",
+      "source_sha256": "a1451bb1a083edadb26fe9b4b60256359fb608eeedf3e27cdbb5d2663d2aea12",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/coverage-2_1-88d43f063caa0c.png"
+      ],
+      "collections": [
+        "Hill -2_1"
+      ]
+    },
+    {
+      "file": "libraries/tile-2_2.blend",
+      "sha256": "3e6ac510a1561ebb1fbb377e2509a3a5acb2bd3f141181e98dd2d9a749ba0e4e",
+      "source": "outputs/tile-2_2/be32ed852aceecdf/scene.blend",
+      "source_sha256": "5b22f3ea4dc6f6a2af083e8fd48b80e4577b22322218be11755dc98d3b028e42",
+      "dependencies": [
+        "libraries/grove.blend",
+        "masks/coverage-2_2-221261aef119bb.png"
+      ],
+      "collections": [
+        "Hill -2_2"
+      ]
+    },
+    {
+      "file": "libraries/transit-garden.blend",
+      "sha256": "f2abb49c909bbe303f0362e59b2073468457e73e9afd3d10b404cd3bf074afb9",
+      "source": "outputs/transit-garden/7cb445b5c798d3d3/scene.blend",
+      "source_sha256": "149333c8412a00dfe3882c4e7baf1b2f41bab03e27b3061d85f5556fd4cc15ab",
+      "dependencies": [],
+      "collections": [
+        "Observatory garden"
+      ]
+    },
+    {
+      "file": "libraries/tri8_house.blend",
+      "sha256": "b60453090320154776a57a81cab7f66269c673b6d567fb13eeb396fef349f272",
+      "source": "outputs/tri8_house/38a9cf2a56cfac60/scene.blend",
+      "source_sha256": "3961fa15dfb5e6132511711b1e36512b96a1d7ffb5ff3b607a627f46b3f17c28",
+      "dependencies": [],
+      "collections": [
+        "136 North Mulberry exterior trial"
+      ]
+    },
+    {
+      "file": "libraries/trumbull_light.blend",
+      "sha256": "890924def655f71e07db9ab6fae589c9eb4548a19b4b786664ca2878995a2372",
+      "source": "outputs/trumbull_light/a55ca9b98ad874b7/scene.blend",
+      "source_sha256": "ea31a0ab2d9cdcd94a419a1967fe5224b96786d0ee8258da74a82f510f34c4d1",
+      "dependencies": [],
+      "collections": [
+        "Trumbull lighting"
+      ]
+    },
+    {
+      "file": "libraries/trumbull_pool.blend",
+      "sha256": "873087523176cdc5e4f543606bf4e7010357b6f300e7277d99f8733284d41ae9",
+      "source": "outputs/trumbull_pool/cf1b8d9ff64c674d/scene.blend",
+      "source_sha256": "233241cfc7b9a8bea6e7f42a12491e1c4d1895bf30fa04641b9a39790ca16048",
+      "dependencies": [],
+      "collections": [
+        "Trumbull basins"
+      ]
+    },
+    {
+      "file": "libraries/trumbull_shell.blend",
+      "sha256": "ef7d9d1bd8270ff3ca8438378a3d00af042e009cb3b55cd5c2a2678362341502",
+      "source": "outputs/trumbull_shell/70c85f2ea17a3103/scene.blend",
+      "source_sha256": "8083c7a66fe04f0080f49358e8e03bb951a78fd2b0a2d17c999048068c003253",
+      "dependencies": [],
+      "collections": [
+        "Trumbull envelope"
+      ]
+    },
+    {
+      "file": "libraries/trumbull_structure.blend",
+      "sha256": "8904af1a915cad83428a385a58fea1776b4b7af20fa1fb1162892b1faba33e88",
+      "source": "outputs/trumbull_structure/42f9748280ec3c68/scene.blend",
+      "source_sha256": "72fd264371956abbffce8ea3a077bf7892908ee5fc7cb23af86644edb0e09e53",
+      "dependencies": [],
+      "collections": [
+        "Trumbull gallery"
+      ]
+    },
+    {
+      "file": "libraries/wellness_court-library.blend",
+      "sha256": "0bfaf315b454b903ac78e6a3b14fbac3d129e53dfca163df83bbf96b0deaaa57",
+      "source": "outputs/wellness_court-library/9422006ddf48a8b5/scene.blend",
+      "source_sha256": "fe00bca7d5cbc69567fa042cbfd3d723c9f39edb6c32d944b3d3ba8138675fa9",
+      "dependencies": [],
+      "collections": [
+        "Hoaglin court"
+      ]
+    },
+    {
+      "file": "libraries/wellness_lights-library.blend",
+      "sha256": "eb2e881597862965b93cd4afa107c63cff882ab6bf14d22472724005a43cdef3",
+      "source": "outputs/wellness_lights-library/172b36d46102314b/scene.blend",
+      "source_sha256": "4e40a77c179d6388705ad5575767e1cdcbb6b36eb8c25d538b9c96a1bd0dc2bf",
+      "dependencies": [],
+      "collections": [
+        "Hoaglin lighting"
+      ]
+    },
+    {
+      "file": "libraries/west_court-library.blend",
+      "sha256": "cc7fcce8b42061668f62865c12d4b6ed50ce67235f82bfed1dad5333b77249a8",
+      "source": "outputs/west_court-library/8f9333c99b51ace2/scene.blend",
+      "source_sha256": "da3ea77848e573e018867d5958de18acc9d86eab2a833a4ef67ec478591c5c92",
+      "dependencies": [],
+      "collections": [
+        "West court"
+      ]
+    },
+    {
+      "file": "libraries/whisler_road.blend",
+      "sha256": "7929f385f5cf3da4417f341590066fed182691e52146aa255299a61a11020ac3",
+      "source": "outputs/whisler_road/5bfebf70336aca43/scene.blend",
+      "source_sha256": "1b3b74f5bc027dc7e64d7fd94eaa828a15462a72dfa6dae1cf7b3437da9a6503",
+      "dependencies": [],
+      "collections": [
+        "Whisler approach"
+      ]
+    },
+    {
+      "file": "masks/coverage-1_-1-9a1521adcb3609.png",
+      "sha256": "198678e977fa695ec0f56aec73c68ef9d2aeee130c48cb2bed8fa2739176e784",
+      "source": "work/coverage-1_-1-9a1521adcb3609.png",
+      "source_sha256": "198678e977fa695ec0f56aec73c68ef9d2aeee130c48cb2bed8fa2739176e784",
+      "dependencies": []
+    },
+    {
+      "file": "masks/coverage-1_0-a21d44d2d30fe5.png",
+      "sha256": "457780c793cf11d521a5fecd4d6e9b0f71b46f7db4a8bc2b1ab9c6b2244d45ed",
+      "source": "work/coverage-1_0-a21d44d2d30fe5.png",
+      "source_sha256": "457780c793cf11d521a5fecd4d6e9b0f71b46f7db4a8bc2b1ab9c6b2244d45ed",
+      "dependencies": []
+    },
+    {
+      "file": "masks/coverage-1_1-a7a596e2b5e831.png",
+      "sha256": "9abd7ee36e8dbd41a7614da58c7d58edd52379157e78340ee73938d572e0bfc8",
+      "source": "work/coverage-1_1-a7a596e2b5e831.png",
+      "source_sha256": "9abd7ee36e8dbd41a7614da58c7d58edd52379157e78340ee73938d572e0bfc8",
+      "dependencies": []
+    },
+    {
+      "file": "masks/coverage-1_2-1d3d7c8e64bf04.png",
+      "sha256": "2a00869476c41adcb0c33d7400f32e5ef2384760ecc52a441c9b4ee5317a0b17",
+      "source": "work/coverage-1_2-1d3d7c8e64bf04.png",
+      "source_sha256": "2a00869476c41adcb0c33d7400f32e5ef2384760ecc52a441c9b4ee5317a0b17",
+      "dependencies": []
+    },
+    {
+      "file": "masks/coverage-2_0-d8e97993a85633.png",
+      "sha256": "0e4aa7deca8bdb78d83d345d7e4c7dea3c529153b83803451ec798f8f26de894",
+      "source": "work/coverage-2_0-d8e97993a85633.png",
+      "source_sha256": "0e4aa7deca8bdb78d83d345d7e4c7dea3c529153b83803451ec798f8f26de894",
+      "dependencies": []
+    },
+    {
+      "file": "masks/coverage-2_1-88d43f063caa0c.png",
+      "sha256": "429a7639504e4276dfc2a4de72ca0dc9847aedb32014cefacf6f1c1e6a08949e",
+      "source": "work/coverage-2_1-88d43f063caa0c.png",
+      "source_sha256": "429a7639504e4276dfc2a4de72ca0dc9847aedb32014cefacf6f1c1e6a08949e",
+      "dependencies": []
+    },
+    {
+      "file": "masks/coverage-2_2-221261aef119bb.png",
+      "sha256": "4d75d844cfb1a53824a2b8e861fdc3f17076865fc4c6a465d2d02fd6fe9e9160",
+      "source": "work/coverage-2_2-221261aef119bb.png",
+      "source_sha256": "4d75d844cfb1a53824a2b8e861fdc3f17076865fc4c6a465d2d02fd6fe9e9160",
+      "dependencies": []
+    },
+    {
+      "file": "masks/coverage0_-1-6b23a64e4fdd12.png",
+      "sha256": "20b46d33d9b719054057d8f65a4aa15db5016647fc06a0eef98df9cc10ddc83a",
+      "source": "work/coverage0_-1-6b23a64e4fdd12.png",
+      "source_sha256": "20b46d33d9b719054057d8f65a4aa15db5016647fc06a0eef98df9cc10ddc83a",
+      "dependencies": []
+    },
+    {
+      "file": "masks/coverage0_0-c7fa90af64d14e.png",
+      "sha256": "ac557c587642a900d9d2df248e844d74d6a4148b98a9ef6b465fa2f9e187224c",
+      "source": "work/coverage0_0-c7fa90af64d14e.png",
+      "source_sha256": "ac557c587642a900d9d2df248e844d74d6a4148b98a9ef6b465fa2f9e187224c",
+      "dependencies": []
+    },
+    {
+      "file": "masks/coverage0_1-b2f6fb10572f90.png",
+      "sha256": "dc9fc4216b38c475c49d334a31bce4d41aec2ebce5617ae160b3a4efc28d8955",
+      "source": "work/coverage0_1-b2f6fb10572f90.png",
+      "source_sha256": "dc9fc4216b38c475c49d334a31bce4d41aec2ebce5617ae160b3a4efc28d8955",
+      "dependencies": []
+    },
+    {
+      "file": "masks/coverage0_2-81023d04659f0d.png",
+      "sha256": "dd6566416b4a7f786ddedcb2b5cbf64b79e2a5d540e88b98cc97ad356976107c",
+      "source": "work/coverage0_2-81023d04659f0d.png",
+      "source_sha256": "dd6566416b4a7f786ddedcb2b5cbf64b79e2a5d540e88b98cc97ad356976107c",
+      "dependencies": []
+    },
+    {
+      "file": "masks/coverage1_-1-41e709c8cdc769.png",
+      "sha256": "abc4f0945e189c3d9bd9144e7b38f9fa767ee648445530c3d9220dea1ff54dff",
+      "source": "work/coverage1_-1-41e709c8cdc769.png",
+      "source_sha256": "abc4f0945e189c3d9bd9144e7b38f9fa767ee648445530c3d9220dea1ff54dff",
+      "dependencies": []
+    },
+    {
+      "file": "masks/coverage1_0-930bbe398f774e.png",
+      "sha256": "aa052a764c409aca132d878857c19716a6b64806d609578391f07e74768b4d91",
+      "source": "work/coverage1_0-930bbe398f774e.png",
+      "source_sha256": "aa052a764c409aca132d878857c19716a6b64806d609578391f07e74768b4d91",
+      "dependencies": []
+    },
+    {
+      "file": "masks/coverage1_1-0cb901f0ee325e.png",
+      "sha256": "4d8dd13bb1a6520d434ef9b2015da2ec638e37bcc748c8dec965ccd1243765dc",
+      "source": "work/coverage1_1-0cb901f0ee325e.png",
+      "source_sha256": "4d8dd13bb1a6520d434ef9b2015da2ec638e37bcc748c8dec965ccd1243765dc",
+      "dependencies": []
+    },
+    {
+      "file": "masks/plantdrive7-31f27aa1895e76db.png",
+      "sha256": "31f27aa1895e76db0b439bcad426d37628f19d6efd64147a95f7ef4811966411",
+      "source": "work/plantdrive7-31f27aa1895e76db.png",
+      "source_sha256": "31f27aa1895e76db0b439bcad426d37628f19d6efd64147a95f7ef4811966411",
+      "dependencies": []
+    }
+  ]
+}

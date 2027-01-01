@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-360 -300 720 600" fill="none" stroke="#C5BDB5" stroke-width=".8">
+  <defs>
+    <path id="hill" d="M-303-158C-253-255-178-161-105-211S-14-272 50-240 113-177 208-177 338-95 267-1 207 106 115 126 65 247-42 253-121 159-175 134-178 44-249 3-328-102-303-158Z" vector-effect="non-scaling-stroke"/>
+  </defs>
+  <use href="#hill" transform="scale(1.38) rotate(-12.8)"/>
+  <use href="#hill" transform="scale(1.32) rotate(-11.52)"/>
+  <use href="#hill" transform="scale(1.26) rotate(-10.24)"/>
+  <use href="#hill" transform="scale(1.20) rotate(-8.96)"/>
+  <use href="#hill" transform="scale(1.14) rotate(-7.68)"/>
+  <use href="#hill" transform="scale(1.08) rotate(-6.4)"/>
+  <use href="#hill" transform="scale(1.02) rotate(-5.12)"/>
+  <use href="#hill" transform="scale(0.96) rotate(-3.84)"/>
+  <use href="#hill" transform="scale(0.90) rotate(-2.56)"/>
+  <use href="#hill" transform="scale(0.84) rotate(-1.28)"/>
+  <use href="#hill" transform="scale(0.78) rotate(0)"/>
+  <use href="#hill" transform="scale(0.72) rotate(1.28)"/>
+  <use href="#hill" transform="scale(0.66) rotate(2.56)"/>
+  <use href="#hill" transform="scale(0.60) rotate(3.84)"/>
+  <use href="#hill" transform="scale(0.54) rotate(5.12)"/>
+  <use href="#hill" transform="scale(0.48) rotate(6.4)"/>
+  <use href="#hill" transform="scale(0.42) rotate(7.68)"/>
+  <use href="#hill" transform="scale(0.36) rotate(8.96)"/>
+  <use href="#hill" transform="scale(0.30) rotate(10.24)"/>
+  <use href="#hill" transform="scale(0.24) rotate(11.52)"/>
+  <use href="#hill" transform="scale(0.18) rotate(12.8)"/>
+</svg>

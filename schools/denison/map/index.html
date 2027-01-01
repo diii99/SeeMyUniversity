@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Denison University · Campus Map</title>
+    <link rel="stylesheet" href="./map.css" />
+  </head>
+  <body data-mode="explore">
+    <canvas
+      aria-label="Interactive three-dimensional campus. Drag to orbit, right-drag to pan and scroll to zoom."
+      tabindex="0"
+    ></canvas>
+    <div id="labels"></div>
+    <header>
+      <div class="brand"><!-- viewer-brand --></div>
+      <div class="search">
+        <div class="box">
+          <i data-icon="search"></i
+          ><input
+            id="query"
+            type="search"
+            placeholder="Search campus"
+            aria-label="Search buildings and gates"
+            autocomplete="off"
+            spellcheck="false"
+          /><button
+            id="directory"
+            title="Buildings and gates"
+            aria-label="Buildings and gates"
+            data-icon="list"
+          ></button>
+        </div>
+        <section id="results" class="places-panel" hidden>
+          <div class="eyebrow" id="matches"></div>
+          <div id="list" class="places-list"></div>
+        </section>
+      </div>
+    </header>
+    <nav aria-label="Map mode">
+      <button data-icon="explore" id="explore">Explore</button>
+      <button data-icon="walk" id="walk">Walk</button>
+      <button data-icon="tour" id="tour">Guided tour</button>
+    </nav>
+    <aside>
+      <button id="north" aria-label="Face north" title="Face north">
+        <small>N</small
+        ><svg viewBox="0 0 32 32">
+          <path fill="#bd2336" d="M16 0 24 19 16 15 8 19Z" />
+          <path fill="#8d979c" d="M16 32 24 19 16 15 8 19Z" />
+        </svg>
+      </button>
+      <section class="stack">
+        <button data-icon="home" id="home" aria-label="Whole campus" title="Whole campus"></button>
+        <button data-icon="plus" id="plus" aria-label="Zoom in" title="Zoom in"></button>
+        <button data-icon="minus" id="minus" aria-label="Zoom out" title="Zoom out"></button>
+      </section>
+      <button data-icon="full" id="full" aria-label="Fullscreen" title="Fullscreen"></button>
+    </aside>
+    <div class="corner">
+      <section id="layers" hidden>
+        <strong>Map layers</strong>
+        <label>Building names<input id="names" type="checkbox" checked /></label>
+        <label>Campus gates<input id="gates" type="checkbox" checked /></label>
+        <label>Trees<input id="trees" type="checkbox" checked /></label>
+        <label>Tour route<input id="route" type="checkbox" /></label>
+        <fieldset id="quality">
+          <legend>Render quality</legend>
+          <div>
+            <label><input type="radio" name="quality" value="low" />Low</label>
+            <label><input type="radio" name="quality" value="medium" checked />Medium</label>
+            <label><input type="radio" name="quality" value="high" />High</label>
+          </div>
+        </fieldset>
+      </section>
+      <button id="layer" data-icon="layers">Layers</button>
+      <button id="about" aria-label="Map information" title="Map information" data-icon="info"></button>
+      <span id="scale"></span>
+    </div>
+    <div id="tip">
+      <span>Drag to rotate</span><span>Right-drag to pan</span><span>Scroll to zoom</span>
+    </div>
+    <section id="place" hidden>
+      <button id="dismiss" data-icon="close" aria-label="Deselect"></button>
+      <div class="eyebrow" id="type"></div>
+      <h2 id="building"></h2>
+      <div class="actions">
+        <button id="here" class="accent" data-icon="walk">Walk here</button>
+        <a href="./Swasey-Chapel.html" id="chapel" hidden>Chapel viewer ↗</a>
+      </div>
+      <div id="doorViews" hidden>
+        <span>Estimated door locations</span>
+        <div id="doorButtons"></div>
+      </div>
+    </section>
+    <section id="ride" aria-label="Tour camera">
+      <button id="third" aria-pressed="true" title="Follow the cart (V)">Third person</button>
+      <button id="first" aria-pressed="false" title="Driver's view (V)">First person</button>
+      <button id="avatar" data-icon="avatar" aria-label="Guide skin tone" aria-controls="tones" aria-expanded="false" title="Guide skin tone"></button>
+      <section id="tones" aria-label="Skin tone" hidden>
+        <strong>Skin tone</strong>
+        <button style="--tone:#ffdcbe" aria-label="Light" aria-pressed="false"></button>
+        <button style="--tone:#efb98f" aria-label="Medium light" aria-pressed="false"></button>
+        <button style="--tone:#d99465" aria-label="Medium" aria-pressed="false"></button>
+        <button style="--tone:#bf744d" aria-label="Tan" aria-pressed="true"></button>
+        <button style="--tone:#905033" aria-label="Brown" aria-pressed="false"></button>
+        <button style="--tone:#5c3327" aria-label="Deep brown" aria-pressed="false"></button>
+      </section>
+    </section>
+    <section id="player" aria-label="Golf cart controls">
+      <button id="play" class="accent" aria-label="Pause"></button>
+      <div>
+        <button id="itinerary" aria-controls="stops" aria-expanded="false" title="Jump to a landmark">
+          <strong></strong><i data-icon="chevron"></i>
+        </button>
+        <span id="elapsed"></span>
+        <input type="range" min="0" step="any" value="0" id="seek" aria-label="Tour time" />
+        <section id="stops" class="places-panel" aria-label="Tour stops" hidden>
+          <div class="eyebrow" id="stopCount"></div>
+          <div id="stopList" class="places-list"></div>
+        </section>
+      </div>
+      <button id="speed" aria-label="Tour speed" title="Change speed">1×</button>
+      <button id="replay" data-icon="restart" aria-label="Restart tour" title="Restart tour"></button>
+      <button id="leave" data-icon="close" aria-label="Exit tour" title="Exit tour"></button>
+    </section>
+    <section id="walkbar">
+      <strong data-icon="walk">Walking</strong>
+      <span>W A S D to move · Drag to look</span>
+      <small>Swipe to look</small>
+      <button id="exitwalk" data-icon="close" aria-label="Exit walk"></button>
+    </section>
+    <div id="pad" role="group" aria-label="Drag to walk, release to stop">
+      <button data-key="w" data-icon="chevron" aria-label="Forward"></button>
+      <button data-key="a" data-icon="chevron" aria-label="Left"></button>
+      <button data-key="s" data-icon="chevron" aria-label="Back"></button>
+      <button data-key="d" data-icon="chevron" aria-label="Right"></button>
+      <i data-icon="walk"></i>
+    </div>
+    <div id="message" role="status"></div>
+    <div id="loading"><span></span>Loading Denison campus…</div>
+    <dialog>
+      <button data-icon="close" id="close" aria-label="Close"></button>
+      <div class="eyebrow">Granville, Ohio</div>
+      <h2>Denison University</h2>
+      <p>This project is made by <a href="https://www.linkedin.com/in/wdnigel/" target="_blank" rel="noopener noreferrer">Di</a>.</p>
+      <p>
+        Search for a building and choose <strong>Walk here</strong> to explore on foot.
+        Drag to look around.
+      </p>
+      <p>
+        Choose <strong>Guided tour</strong> to ride the red golf cart from the Main Entrance.
+        Press <strong>V</strong> to switch views or <strong>Space</strong> to pause and resume.
+        Select a stop to skip ahead.
+      </p>
+      <p>
+        Some buildings and paths may look different in person.
+        Ask Denison which routes are open and accessible.
+      </p>
+      <p>
+        129 West College is private. The map leaves out the Biological Reserve and the Dustin site.
+      </p>
+      <small
+        >Blender · Three.js · USGS elevation ·
+        <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> ·
+        <a href="https://polyhaven.com/license">Poly Haven</a><br />
+        <a href="https://buymeacoffee.com/mapachina" target="_blank" rel="noopener noreferrer">support me</a></small
+      >
+    </dialog>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

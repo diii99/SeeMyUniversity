@@ -1,0 +1,9 @@
+{
+  "chapel": [
+    "brick.webp", "field.webp", "grit.webp", "joints.webp", "sky.webp", "swasey.glb",
+    "view0.webp", "view1.webp", "view2.webp", "view3.webp"
+  ],
+  "campus": [
+    "brick.webp", "campus.glb.gz", "field.webp", "joints.webp", "map.json", "sky.webp"
+  ]
+}

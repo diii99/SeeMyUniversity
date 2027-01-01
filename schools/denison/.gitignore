@@ -1,0 +1,16 @@
+*.blend[0-9]*
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env*
+.dev.vars*
+.wrangler/
+.venv/
+blender/cart/VisitorCart.glb
+
+node_modules/
+dist/
+cloudflare-site/
+.cloudflare-files.json
+map/denison-wordmark.png
