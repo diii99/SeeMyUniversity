@@ -1,0 +1,4 @@
+interface:
+  display_name: "See My University"
+  short_description: "Build and check interactive 3D campus tours"
+  default_prompt: "Use $see-my-university to add a university to the directory and verify its 3D campus map and landmark preview."
